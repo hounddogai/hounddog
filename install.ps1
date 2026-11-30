@@ -266,8 +266,18 @@
     # renames the running copy aside, as this script does.
     if (-not $IsShared -and $Version -match '^[0-9A-Za-z.-]+$' -and (Split-Path -Leaf $Directory) -eq 'bin') {
         $Kept = Join-Path (Join-Path (Split-Path -Parent $Directory) 'versions') $Version
-        New-Item -ItemType Directory -Path $Kept -Force | Out-Null
-        Copy-Item -LiteralPath $Binary -Destination (Join-Path $Kept 'hounddog.exe') -Force
+        # The copy goes to a partial download's folder, which the updater never activates and deletes when it prunes,
+        # and is renamed into place once complete, so an interrupted install leaves no truncated copy to roll back to.
+        $Staged = "$Kept.partial"
+        if (Test-Path -LiteralPath $Staged) {
+            Remove-Item -LiteralPath $Staged -Recurse -Force
+        }
+        New-Item -ItemType Directory -Path $Staged -Force | Out-Null
+        Copy-Item -LiteralPath $Binary -Destination (Join-Path $Staged 'hounddog.exe') -Force
+        if (Test-Path -LiteralPath $Kept) {
+            Remove-Item -LiteralPath $Kept -Recurse -Force
+        }
+        Move-Item -LiteralPath $Staged -Destination $Kept
         Set-Content -LiteralPath (Join-Path $Directory 'current') -Value $Version -NoNewline -Encoding ascii
         # A given version stays until the user asks for another, so it turns automatic updates off, and installing the
         # latest release turns them on again. A release too old to have automatic updates refuses the command.

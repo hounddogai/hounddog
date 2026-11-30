@@ -1,6 +1,6 @@
 # HoundDog.ai Data Sinks
 
-Generated: 2026-11-24 16:53:29
+Generated: 2026-11-30 03:35:22
 
 🟩 Supported  🟨 Partially Supported  🟥 Not Supported Yet  ⬜ Not Applicable
 
@@ -10,38 +10,38 @@ Generated: 2026-11-24 16:53:29
 | Ably \(ably\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
 | ActiveCampaign \(activecampaign\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Ada \(ada\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Adobe \(adobe\) | 🟥 | 🟥 | 🟥 | 🟥 | 🟥 | 🟥 | 🟥 | 🟩 |
+| Adobe \(adobe\) | 🟥 | 🟥 | 🟥 | 🟥 | ⬜ | 🟥 | ⬜ | 🟩 |
 | Adobe Commerce \(adobe\-commerce\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | ADP \(adp\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | AdRoll \(adroll\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Adyen \(adyen\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| AfterShip \(aftership\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Adyen \(adyen\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| AfterShip \(aftership\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | AgentMail \(agentmail\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Aha\! \(aha\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Airbrake \(airbrake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Airbrake \(airbrake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | Airship \(airship\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 |
 | Airtable \(airtable\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Akamai \(akamai\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Algolia \(algolia\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Algolia \(algolia\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Amplitude \(amplitude\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 |
-| Anthropic \(anthropic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Anthropic \(anthropic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Apache Hive \(hive\) | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | Apache Kafka \(kafka\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | 🟩 |
-| AppDynamics \(appdynamics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 |
+| AppDynamics \(appdynamics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 |
 | AppsFlyer \(appsflyer\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 |
 | AppSignal \(appsignal\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Appwrite \(appwrite\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Arize AI \(arize\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Asana \(asana\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Arize AI \(arize\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Asana \(asana\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | AssemblyAI \(assemblyai\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Astronomer.io \(astro\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
-| Atlassian \(atlassian\) | 🟥 | 🟥 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Atlassian Jira \(atlassian\-jira\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Auth0 \(auth0\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
-| Authorize.Net \(authorize\-net\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Atlassian \(atlassian\) | 🟥 | 🟥 | 🟥 | 🟥 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Atlassian Jira \(atlassian\-jira\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Auth0 \(auth0\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Authorize.Net \(authorize\-net\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | AutoGen \(autogen\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Avalara \(avalara\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| AVD \(azure\-virtual\-desktop\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| AVD \(azure\-virtual\-desktop\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | AWAIR \(awair\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | AWS \(aws\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS ACM \(aws\-acm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -126,10 +126,10 @@ Generated: 2026-11-24 16:53:29
 | AWS Entity Resolution \(aws\-entityresolution\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS EventBridge \(aws\-eventbridge\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS EVS \(aws\-evs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS FinSpace \(aws\-finspace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 |
+| AWS FinSpace \(aws\-finspace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ |
 | AWS Firewall Manager \(aws\-firewall\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS FIS \(aws\-fis\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS for Telecom \(aws\-telecom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| AWS for Telecom \(aws\-telecom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | AWS Forecast \(aws\-forecast\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Fraud Detector \(aws\-frauddetector\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Free Tier \(aws\-freetier\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -181,12 +181,12 @@ Generated: 2026-11-24 16:53:29
 | AWS Neptune \(aws\-neptune\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Network Firewall \(aws\-networkfirewall\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Network Manager \(aws\-networkmanager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS Nimble Studio \(aws\-nimblestudio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| AWS Nimble Studio \(aws\-nimblestudio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | AWS Nova Act \(aws\-nova\-act\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS OpenSearch \(aws\-opensearch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Organizations \(aws\-organizations\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Outposts \(aws\-outposts\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS Panorama \(aws\-panorama\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 |
+| AWS Panorama \(aws\-panorama\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ |
 | AWS Partner Central \(aws\-partners\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Payment Cryptography \(aws\-payment\-crypto\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS PCS \(aws\-pcs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -220,7 +220,7 @@ Generated: 2026-11-24 16:53:29
 | AWS Shield \(aws\-shield\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Signer \(aws\-signer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS SimpleDB \(aws\-simpledb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS SimSpace Weaver \(aws\-simspaceweaver\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 |
+| AWS SimSpace Weaver \(aws\-simspaceweaver\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ |
 | AWS Snowball \(aws\-snowball\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS SNS \(aws\-sns\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS SQS \(aws\-sqs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -231,7 +231,7 @@ Generated: 2026-11-24 16:53:29
 | AWS SWF \(aws\-swf\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Textract \(aws\-textract\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Timestream \(aws\-timestream\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS TNB \(aws\-tnb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 |
+| AWS TNB \(aws\-tnb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ |
 | AWS Transcribe \(aws\-transcribe\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Transfer Family \(aws\-transfer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Transform \(aws\-transform\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -250,121 +250,127 @@ Generated: 2026-11-24 16:53:29
 | AWS X\-Ray \(aws\-xray\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Axiom \(axiom\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Azure \(azure\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure ADF \(azure\-data\-factory\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure ADLS \(azure\-data\-lake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Advisor \(azure\-advisor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure AI Search \(azure\-cognitive\-search\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Analysis Services \(azure\-analysis\-services\) | 🟥 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure APIM \(azure\-api\-management\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure App Config \(azure\-app\-config\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure App Insights \(azure\-application\-insights\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure App Service \(azure\-app\-service\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure App Testing \(azure\-app\-testing\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Arc \(azure\-arc\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure ARM \(azure\-resource\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Artifact Signing \(azure\-trusted\-signing\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Attestation \(azure\-attestation\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Automanage \(azure\-automanage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Automation \(azure\-automation\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Backup \(azure\-backup\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Batch \(azure\-batch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Blob Storage \(azure\-blob\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure Blueprints \(azure\-blueprints\) | 🟥 | 🟥 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure CDN \(azure\-cdn\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Chaos Studio \(azure\-chaos\-studio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Communication \(azure\-comm\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Azure Compute \(azure\-compute\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Compute Fleet \(azure\-compute\-fleet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Confidential Ledger \(azure\-confidential\-ledger\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Containers \(azure\-containers\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Copilot \(azure\-portalservices\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Cosmos DB \(azure\-cosmos\-db\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure Cost Management \(azure\-cmb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Data Box \(azure\-databox\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Data Catalog \(azure\-data\-catalog\) | 🟥 | 🟩 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Data Explorer \(azure\-data\-explorer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Data Share \(azure\-data\-share\) | 🟩 | 🟥 | 🟥 | 🟨 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Databricks \(azure\-databricks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure DevOps \(azure\-devops\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure DevTest Labs \(azure\-devtest\-labs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Digital Twins \(azure\-digital\-twins\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure DMS \(azure\-db\-migration\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure DNS \(azure\-dns\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Elastic SAN \(azure\-elastic\-san\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Event Grid \(azure\-event\-grid\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Event Hubs \(azure\-event\-hubs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure Files \(azure\-files\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Fluid Relay \(azure\-fluid\-relay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Front Door \(azure\-front\-door\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Functions \(azure\-functions\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure HDInsight \(azure\-hdinsight\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Health Data \(azure\-health\-data\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure HorizonDB \(azure\-horizondb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure HSM \(azure\-hsm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Identity \(azure\-identity\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure IoT \(azure\-iot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Key Vault \(azure\-key\-vault\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure Kubernetes Config \(azure\-kubernetes\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Lab Services \(azure\-lab\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Local \(azure\-local\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Log Analytics \(azure\-log\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Logic Apps \(azure\-logic\-apps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Managed Identities \(azure\-managed\-identity\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Maps \(azure\-maps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Migrate \(azure\-migrate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure ML \(azure\-ml\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Monitor \(azure\-monitor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure MySQL \(azure\-database\-for\-mysql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure NetApp Files \(azure\-netapp\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Networking \(azure\-networking\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Notification Hubs \(azure\-notification\-hubs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Operator Nexus \(azure\-operator\-nexus\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Policy \(azure\-policy\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure PostgreSQL \(azure\-database\-for\-postgresql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Quantum \(azure\-quantum\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Queue Storage \(azure\-queue\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Azure Relay \(azure\-relay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Resource Graph \(azure\-resource\-graph\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Resource Mover \(azure\-resource\-mover\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Service Bus \(azure\-service\-bus\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Service Fabric \(azure\-service\-fabric\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure SignalR \(azure\-signalr\-service\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Site Recovery \(azure\-site\-recovery\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Speech \(azure\-speech\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Azure Sphere \(azure\-sphere\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Spring Apps \(azure\-spring\-apps\) | 🟩 | 🟥 | 🟩 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure SQL \(azure\-sql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Stack \(azure\-stack\) | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 | 🟥 | 🟥 |
-| Azure Stack Edge \(azure\-stack\-edge\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Storage \(azure\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Stream Analytics \(azure\-stream\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Synapse Analytics \(azure\-synapse\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Tables \(azure\-tables\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Traffic Manager \(azure\-traffic\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Visual Studio \(azure\-visual\-studio\) | 🟥 | 🟩 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure VNet \(azure\-virtual\-network\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Azure Web PubSub \(azure\-web\-pubsub\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Azure ACI \(azure\-container\-instances\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure ACR \(azure\-container\-registry\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure ADF \(azure\-data\-factory\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure ADLS \(azure\-data\-lake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Advisor \(azure\-advisor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure AI Search \(azure\-cognitive\-search\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Analysis Services \(azure\-analysis\-services\) | ⬜ | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
+| Azure APIM \(azure\-api\-management\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure App Config \(azure\-app\-config\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure App Insights \(azure\-application\-insights\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure App Service \(azure\-app\-service\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure App Testing \(azure\-app\-testing\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Arc \(azure\-arc\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure ARM \(azure\-resource\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Artifact Signing \(azure\-trusted\-signing\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Attestation \(azure\-attestation\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Automanage \(azure\-automanage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Automation \(azure\-automation\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Backup \(azure\-backup\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Batch \(azure\-batch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Blob Storage \(azure\-blob\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Blueprints \(azure\-blueprints\) | ⬜ | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
+| Azure CDN \(azure\-cdn\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Chaos Studio \(azure\-chaos\-studio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Communication \(azure\-comm\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Azure Compute \(azure\-compute\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Compute Fleet \(azure\-compute\-fleet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Confidential Ledger \(azure\-confidential\-ledger\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Containers \(azure\-containers\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Copilot \(azure\-portalservices\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Cosmos DB \(azure\-cosmos\-db\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Cost Management \(azure\-cmb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Data Box \(azure\-databox\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Data Catalog \(azure\-data\-catalog\) | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
+| Azure Data Explorer \(azure\-data\-explorer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
+| Azure Data Share \(azure\-data\-share\) | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
+| Azure Databricks \(azure\-databricks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure DevOps \(azure\-devops\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure DevTest Labs \(azure\-devtest\-labs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Digital Twins \(azure\-digital\-twins\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure DMS \(azure\-db\-migration\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure DNS \(azure\-dns\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Elastic SAN \(azure\-elastic\-san\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Event Grid \(azure\-event\-grid\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Event Hubs \(azure\-event\-hubs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Files \(azure\-files\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Fluid Relay \(azure\-fluid\-relay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Front Door \(azure\-front\-door\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Functions \(azure\-functions\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure HDInsight \(azure\-hdinsight\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Health Data \(azure\-health\-data\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure HorizonDB \(azure\-horizondb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure HSM \(azure\-hsm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Identity \(azure\-identity\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure IoT \(azure\-iot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure IoT Central \(azure\-iot\-central\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure IoT Hub \(azure\-iot\-hub\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Key Vault \(azure\-key\-vault\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Kubernetes Config \(azure\-kubernetes\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Lab Services \(azure\-lab\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Local \(azure\-local\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Log Analytics \(azure\-log\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Logic Apps \(azure\-logic\-apps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Managed Identities \(azure\-managed\-identity\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Maps \(azure\-maps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure MariaDB \(azure\-database\-for\-mariadb\) | 🟥 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Migrate \(azure\-migrate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure ML \(azure\-ml\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Monitor \(azure\-monitor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure MySQL \(azure\-database\-for\-mysql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure NetApp Files \(azure\-netapp\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Networking \(azure\-networking\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Notification Hubs \(azure\-notification\-hubs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
+| Azure OpenAI \(azure\-openai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Operator Nexus \(azure\-operator\-nexus\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Policy \(azure\-policy\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure PostgreSQL \(azure\-database\-for\-postgresql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Quantum \(azure\-quantum\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Queue Storage \(azure\-queue\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Relay \(azure\-relay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Resource Graph \(azure\-resource\-graph\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Resource Mover \(azure\-resource\-mover\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Service Bus \(azure\-service\-bus\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Service Fabric \(azure\-service\-fabric\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure SignalR \(azure\-signalr\-service\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
+| Azure Site Recovery \(azure\-site\-recovery\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Speech \(azure\-speech\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Azure Sphere \(azure\-sphere\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Spring Apps \(azure\-spring\-apps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure SQL \(azure\-sql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Stack \(azure\-stack\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
+| Azure Stack Edge \(azure\-stack\-edge\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Storage \(azure\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Stream Analytics \(azure\-stream\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Synapse Analytics \(azure\-synapse\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Tables \(azure\-tables\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Azure Traffic Manager \(azure\-traffic\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Visual Studio \(azure\-visual\-studio\) | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
+| Azure VNet \(azure\-virtual\-network\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure Web PubSub \(azure\-web\-pubsub\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | BambooHR \(bamboohr\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | BentoML \(bentoml\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Better Stack \(better\-stack\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | BigCommerce \(bigcommerce\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Bird \(bird\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Bitbucket \(atlassian\-bitbucket\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Bird \(bird\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
+| Bitbucket \(atlassian\-bitbucket\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Bitly \(bitly\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | BoldSign \(boldsign\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| Box \(box\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Braintree \(braintree\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Box \(box\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Braintree \(braintree\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Braze \(braze\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
-| Brevo \(brevo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Bugsnag \(bugsnag\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Brevo \(brevo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
+| Bugsnag \(bugsnag\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Bullhorn \(bullhorn\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Calendly \(calendly\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Campaign Monitor \(campaign\-monitor\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Canny \(canny\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Cerebras Inference \(cerebras\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Chameleon \(chameleon\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Chargebee \(chargebee\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Checkout.com \(checkout\-com\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Chargebee \(chargebee\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Checkout.com \(checkout\-com\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Chroma \(chroma\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Chrome Enterprise Premium \(google\-cloud\-beyondcorp\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | CircleCI \(circleci\) | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
@@ -373,25 +379,25 @@ Generated: 2026-11-24 16:53:29
 | Cisco IMC \(cisco\-imc\) | 🟩 | ⬜ | 🟥 | ⬜ | 🟥 | 🟥 | ⬜ | ⬜ |
 | Cisco Intersight \(cisco\-intersight\) | 🟩 | ⬜ | 🟥 | ⬜ | 🟥 | 🟥 | ⬜ | ⬜ |
 | Cisco ISE \(cisco\-ise\) | 🟩 | ⬜ | 🟥 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Cisco Meraki \(cisco\-meraki\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 | 🟥 |
+| Cisco Meraki \(cisco\-meraki\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ | ⬜ |
 | Cisco UCS \(cisco\-ucs\) | 🟩 | ⬜ | 🟥 | ⬜ | 🟥 | 🟥 | ⬜ | ⬜ |
-| Cisco Webex \(cisco\-webex\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 | 🟩 |
+| Cisco Webex \(cisco\-webex\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ | 🟩 |
 | Clearbit \(clearbit\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Clerk \(clerk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| ClickHouse \(clickhouse\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| ClickHouse \(clickhouse\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | ClickSend \(clicksend\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | ClickUp \(clickup\) | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Cloudflare \(cloudflare\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
-| Cloudinary \(cloudinary\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Cloudinary \(cloudinary\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | CockroachDB \(cockroachdb\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
 | Coda \(coda\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Codat \(codat\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
-| Cohere \(cohere\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Cohere \(cohere\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Commercetools \(commercetools\) | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Commvault \(commvault\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Commvault \(commvault\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Config Files \(configs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Confluence \(confluence\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
-| Confluent \(confluent\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Confluent \(confluent\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | Constant Contact \(constant\-contact\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Contentful \(contentful\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | 🟩 |
 | Cookies \(cookies\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -399,23 +405,23 @@ Generated: 2026-11-24 16:53:29
 | Coralogix \(coralogix\) | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 |
 | CoreWeave \(coreweave\) | 🟥 | 🟥 | 🟥 | 🟥 | 🟨 | 🟥 | 🟥 | 🟥 |
 | Coupa \(coupa\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Courier \(courier\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Courier \(courier\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | CrewAI \(crewai\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | CrowdStrike \(crowdstrike\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Customer.io \(customer\-io\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
-| Databricks \(databricks\) | 🟩 | 🟥 | 🟩 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Databricks \(databricks\) | 🟩 | 🟥 | 🟩 | 🟥 | 🟩 | 🟥 | 🟥 | ⬜ |
 | Datadog \(datadog\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Datafold \(datafold\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Deel \(deel\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Deepgram \(deepgram\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Deepgram \(deepgram\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | DeepL \(deepl\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| DeepSeek \(deepseek\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
-| Defender EASM \(azure\-defender\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Defender for Cloud \(azure\-security\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| DeepSeek \(deepseek\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ |
+| Defender EASM \(azure\-defender\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Defender for Cloud \(azure\-security\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Delighted \(delighted\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Dell \(dell\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Dell \(dell\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Demandbase \(demandbase\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Descope \(descope\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Descope \(descope\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Digital River \(digital\-river\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | DigitalOcean \(digitalocean\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Discord \(discord\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
@@ -427,12 +433,12 @@ Generated: 2026-11-24 16:53:29
 | Dropbox \(dropbox\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | 🟩 |
 | Dropbox Sign \(dropbox\-sign\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Duo \(duo\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
-| Dynatrace \(dynatrace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| EasyPost \(easypost\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Dynatrace \(dynatrace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| EasyPost \(easypost\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Egnyte \(egnyte\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Elastic \(elastic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | ElevenLabs \(elevenlabs\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 |
-| Entra Domain Services \(azure\-entra\-ds\) | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Entra Domain Services \(azure\-entra\-ds\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Environment Variables \(env\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Eventbrite \(eventbrite\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Expedia \(expedia\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
@@ -445,24 +451,24 @@ Generated: 2026-11-24 16:53:29
 | Firebase \(google\-firebase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Fivetran \(fivetran\) | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Flagsmith \(flagsmith\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Foundry Tools \(azure\-ai\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Foundry Tools \(azure\-ai\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | FreshBooks \(freshbooks\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Freshdesk \(freshdesk\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Freshworks \(freshworks\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 |
 | Front \(front\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Fullstory \(fullstory\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
-| FusionAuth \(fusionauth\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| FusionAuth \(fusionauth\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Gainsight \(gainsight\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | GCP Access Approval \(google\-cloud\-accessapproval\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Access Context Manager \(google\-cloud\-accesscontextmanager\) | 🟨 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Advisory Notifications \(google\-cloud\-advisorynotifications\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Agent Platform \(google\-vertexai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Agent Platform Vision \(google\-cloud\-visionai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Agent Platform Vision \(google\-cloud\-visionai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP AI Commerce Search \(google\-cloud\-retail\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP AI Hypercomputer \(google\-cloud\-ai\-hypercomputer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Airflow \(google\-cloud\-composer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP AlloyDB \(google\-cloud\-alloydb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP AML AI \(google\-cloud\-aml\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP AML AI \(google\-cloud\-aml\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP API Gateway \(google\-cloud\-apigateway\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP API Keys \(google\-cloud\-apikeys\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Apigee \(google\-cloud\-apigee\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -475,7 +481,7 @@ Generated: 2026-11-24 16:53:29
 | GCP Assured Workloads \(google\-cloud\-assuredworkloads\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Backup and DR \(google\-cloud\-backup\-dr\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Bare Metal \(google\-bare\-metal\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Batch \(google\-cloud\-batch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| GCP Batch \(google\-cloud\-batch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | GCP BigQuery \(google\-cloud\-bigquery\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Bigtable \(google\-cloud\-bigtable\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Billing \(google\-cloud\-billing\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -488,15 +494,15 @@ Generated: 2026-11-24 16:53:29
 | GCP CX Insights \(google\-cloud\-contact\-center\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Data Boundary \(google\-cloud\-sovereign\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Data Fusion \(google\-cloud\-data\-fusion\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Data Lineage \(google\-cloud\-data\-lineage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Data Lineage \(google\-cloud\-data\-lineage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Data Protection \(google\-cloud\-sdp\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Database Center \(google\-cloud\-database\-center\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| GCP Dataflow \(google\-cloud\-dataflow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| GCP Database Center \(google\-cloud\-database\-center\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| GCP Dataflow \(google\-cloud\-dataflow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | GCP Dataform \(google\-cloud\-dataform\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Datastream \(google\-cloud\-datastream\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Deploy \(google\-cloud\-deploy\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Developer Connect \(google\-cloud\-devconnect\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Device Streaming \(google\-cloud\-devicestreaming\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Device Streaming \(google\-cloud\-devicestreaming\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Dialogflow \(google\-cloud\-dialogflow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP DMS \(google\-cloud\-dms\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Document AI \(google\-cloud\-documentai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -504,9 +510,9 @@ Generated: 2026-11-24 16:53:29
 | GCP Eventarc \(google\-cloud\-eventarc\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Filestore \(google\-cloud\-filestore\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Firestore \(google\-cloud\-firestore\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Fleet Routing \(google\-cloud\-fleet\-routing\) | 🟩 | 🟥 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Fleet Routing \(google\-cloud\-fleet\-routing\) | 🟩 | 🟥 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Fraud Defense \(google\-cloud\-recaptcha\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Gemini Data Analytics \(google\-cloud\-geminidataanalytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Gemini Data Analytics \(google\-cloud\-geminidataanalytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP GKE \(google\-cloud\-gke\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Healthcare \(google\-cloud\-healthcare\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP IAM \(google\-cloud\-iam\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -519,16 +525,16 @@ Generated: 2026-11-24 16:53:29
 | GCP Kafka \(google\-cloud\-kafka\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP KMS \(google\-cloud\-kms\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Knowledge Catalog \(google\-cloud\-dataplex\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Knowledge Graph \(google\-cloud\-ekg\) | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 | 🟥 |
-| GCP Live Stream \(google\-cloud\-livesteam\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Knowledge Graph \(google\-cloud\-ekg\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
+| GCP Live Stream \(google\-cloud\-livesteam\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Location Finder \(google\-cloud\-locationfinder\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Logging \(google\-cloud\-logging\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Lustre \(google\-cloud\-lustre\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Lustre \(google\-cloud\-lustre\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Marketplace \(google\-cloud\-marketplace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Memorystore \(google\-cloud\-memorystore\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Microsoft AD \(google\-cloud\-managedidentities\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Migration Center \(google\-cloud\-migration\-center\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Model Armor \(google\-cloud\-model\-armor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Model Armor \(google\-cloud\-model\-armor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Monitoring \(google\-cloud\-monitoring\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Natural Language \(google\-cloud\-language\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP NetApp Volumes \(google\-cloud\-netapp\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -545,9 +551,9 @@ Generated: 2026-11-24 16:53:29
 | GCP Secret Manager \(google\-cloud\-secretmanager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Secure Source Manager \(google\-cloud\-secure\-src\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Security \(google\-cloud\-security\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Service Catalog \(google\-cloud\-service\-catalog\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| GCP Service Catalog \(google\-cloud\-service\-catalog\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | GCP Service Directory \(google\-cloud\-service\-directory\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Service Health \(google\-cloud\-service\-health\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Service Health \(google\-cloud\-service\-health\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Service Infra \(google\-cloud\-service\-infra\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Service Usage \(google\-cloud\-service\-usage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Shell \(google\-cloud\-shell\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -558,13 +564,13 @@ Generated: 2026-11-24 16:53:29
 | GCP Storage \(google\-cloud\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Talent Solution \(google\-cloud\-talent\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Tasks \(google\-cloud\-tasks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Telecom Automation \(google\-cloud\-telecom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Telecom Automation \(google\-cloud\-telecom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP TPU \(google\-cloud\-tpu\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Trace \(google\-cloud\-trace\) | 🟩 | 🟥 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Transcoder \(google\-cloud\-transcoder\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Translation AI \(google\-cloud\-translate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Video AI \(google\-cloud\-video\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GCP Video Stitcher \(google\-cloud\-video\-stitcher\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| GCP Video Stitcher \(google\-cloud\-video\-stitcher\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | GCP Vision \(google\-cloud\-vision\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP VM Manager \(google\-cloud\-vm\-manager\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP VMware \(google\-cloud\-vmware\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -572,21 +578,21 @@ Generated: 2026-11-24 16:53:29
 | GCP Web Risk \(google\-cloud\-webrisk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Workflows \(google\-cloud\-workflows\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | GCP Workstations \(google\-cloud\-workstations\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| Genesys \(genesys\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Genesys \(genesys\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | Ghost \(ghost\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | GitHub \(github\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| GitLab \(gitlab\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| GoCardless \(gocardless\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| GitLab \(gitlab\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
+| GoCardless \(gocardless\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | GoDaddy \(godaddy\) | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Gong \(gong\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Google \(google\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Ads \(google\-ads\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Analytics \(google\-analytics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Google Area 120 \(google\-area120\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Google Area 120 \(google\-area120\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Google Calendar \(google\-calendar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Chat \(google\-chat\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Cloud \(google\-cloud\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| Google Distributed Cloud \(google\-distributed\-cloud\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Google Distributed Cloud \(google\-distributed\-cloud\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Google Docs \(google\-docs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Drive \(google\-drive\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google GenAI \(google\-genai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
@@ -594,7 +600,7 @@ Generated: 2026-11-24 16:53:29
 | Google Health \(google\-health\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Maps \(google\-maps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Google Meet \(google\-meet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| Google SecOps \(google\-cloud\-chronicle\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Google SecOps \(google\-cloud\-chronicle\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Google Sheets \(google\-sheets\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Shopping \(google\-shopping\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Tag Manager \(google\-tag\-manager\) | 🟥 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -602,30 +608,30 @@ Generated: 2026-11-24 16:53:29
 | Google Workspace \(google\-workspace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google YouTube \(google\-youtube\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Gorgias \(gorgias\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Grafana \(grafana\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Grafana \(grafana\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | GraphQL \(graphql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 |
 | Greenhouse \(greenhouse\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Groq \(groq\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Groq \(groq\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | gRPC \(grpc\) | 🟥 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Gusto \(gusto\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
-| Healthcare agent service \(azure\-health\-bot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Healthcare agent service \(azure\-health\-bot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Heap \(heap\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | Help Scout \(help\-scout\) | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | Heroku \(heroku\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | HiBob \(hibob\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Hightouch \(hightouch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Honeybadger \(honeybadger\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Honeycomb \(honeycomb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Hightouch \(hightouch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
+| Honeybadger \(honeybadger\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
+| Honeycomb \(honeycomb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | HTTP \(http\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| HubSpot \(hubspot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| HubSpot \(hubspot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Hugging Face \(huggingface\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 |
-| IBM \(ibm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| IBM \(ibm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | ID.me \(id\-me\) | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| Increase \(increase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Increase \(increase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Infobip \(infobip\) | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
-| Informatica \(informatica\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Informatica \(informatica\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Instana \(instana\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟩 |
-| Intercom \(intercom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Intercom \(intercom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Ironclad \(ironclad\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Iterable \(iterable\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | Jamf \(jamf\) | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
@@ -633,13 +639,13 @@ Generated: 2026-11-24 16:53:29
 | JumpCloud \(jumpcloud\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Keap \(keap\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Kentik \(kentik\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Keycloak \(keycloak\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Keycloak \(keycloak\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Kibana \(kibana\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Kit \(kit\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Klarna \(klarna\) | 🟩 | 🟩 | 🟨 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Klarna \(klarna\) | 🟩 | 🟩 | 🟨 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Klaviyo \(klaviyo\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
-| Knock \(knock\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Kore.ai \(kore\-ai\) | 🟥 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Knock \(knock\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Kore.ai \(kore\-ai\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟥 |
 | LangChain \(langchain\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Langfuse \(langfuse\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | LangGraph \(langgraph\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -651,37 +657,37 @@ Generated: 2026-11-24 16:53:29
 | Lithic \(lithic\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | LiveChat \(livechat\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 |
 | LlamaIndex \(llama\-index\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
-| Lob \(lob\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Lob \(lob\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Local Storage \(local\-storage\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | LogRocket \(logrocket\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | Logs \(logs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Logz.io \(logzio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Logz.io \(logzio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Lokalise \(lokalise\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 |
 | M\-Files \(m\-files\) | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Mailchimp \(mailchimp\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 |
-| Mailgun \(mailgun\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Mailjet \(mailjet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Mailgun \(mailgun\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Mailjet \(mailjet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Marketo \(marketo\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Marqeta \(marqeta\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Matomo \(matomo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Matomo \(matomo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Matrix \(matrix\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Meilisearch \(meilisearch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Mem0 \(mem0\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Mercury \(mercury\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Merge \(merge\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Microsoft \(microsoft\) | 🟩 | 🟩 | 🟨 | 🟨 | 🟨 | 🟥 | 🟩 | 🟥 |
-| Microsoft Discovery \(azure\-discovery\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Microsoft Entra ID \(azure\-entra\-id\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Microsoft Marketplace \(azure\-marketplace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Microsoft Power Platform \(azure\-power\-platform\) | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Microsoft Purview \(azure\-purview\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Microsoft Sentinel \(azure\-sentinel\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Microsoft Teams \(microsoft\-teams\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Merge \(merge\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Microsoft \(microsoft\) | 🟩 | 🟩 | 🟨 | 🟨 | 🟨 | 🟥 | 🟩 | ⬜ |
+| Microsoft Discovery \(azure\-discovery\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Microsoft Entra ID \(azure\-entra\-id\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Microsoft Marketplace \(azure\-marketplace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Microsoft Power Platform \(azure\-power\-platform\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
+| Microsoft Purview \(azure\-purview\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Microsoft Sentinel \(azure\-sentinel\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Microsoft Teams \(microsoft\-teams\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Milvus \(milvus\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ |
 | Miro \(miro\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Mistral AI \(mistralai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Mistral AI \(mistralai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | Mixmax \(mixmax\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Mixpanel \(mixpanel\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Mixpanel \(mixpanel\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Modal \(modal\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Modern Treasury \(modern\-treasury\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | Mollie \(mollie\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -693,17 +699,17 @@ Generated: 2026-11-24 16:53:29
 | Mural \(mural\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | MX Technologies \(mx\-technologies\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | MySQL \(mysql\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | 🟩 |
-| Napster \(napster\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Napster \(napster\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Neon \(neon\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| NeverBounce \(neverbounce\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| New Relic \(new\-relic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
-| NGINX \(nginx\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| NeverBounce \(neverbounce\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| New Relic \(new\-relic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| NGINX \(nginx\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Notion \(notion\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Novu \(novu\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Novu \(novu\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | NVIDIA \(nvidia\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | NVIDIA Dynamo\-Triton \(nvidia\-dynamo\-triton\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Nylas \(nylas\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| Okta \(okta\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Okta \(okta\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Ollama \(ollama\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | OneDrive \(onedrive\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ |
 | OneLogin \(onelogin\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
@@ -712,95 +718,96 @@ Generated: 2026-11-24 16:53:29
 | OpenAI \(openai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | OpenRouter \(openrouter\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | OpenTelemetry \(opentelemetry\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Optimizely \(optimizely\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Optimizely \(optimizely\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Oracle Database@GCP \(google\-cloud\-oracledb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Oracle DB \(oracle\-db\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Oracle NetSuite \(oracle\-netsuite\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Ortto \(ortto\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Ory Network \(ory\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Outlook \(outlook\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Ory Network \(ory\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Outlook \(outlook\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Outreach \(outreach\) | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
-| Paddle \(paddle\) | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 |
-| PagerDuty \(pagerduty\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Palo Alto Networks \(palo\-alto\-networks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Paddle \(paddle\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 |
+| PagerDuty \(pagerduty\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Palo Alto Networks \(palo\-alto\-networks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | PandaDoc \(pandadoc\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| PayPal \(paypal\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| PayPal \(paypal\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Peewee \(peewee\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Perplexity \(perplexity\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Personio \(personio\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Pinecone \(pinecone\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Pinecone \(pinecone\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Pipedrive \(pipedrive\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Plaid \(plaid\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Planetary Computer Pro \(azure\-planetary\-computer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Plaid \(plaid\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Planetary Computer Pro \(azure\-planetary\-computer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | PlanetScale \(planetscale\) | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
-| Playwright Workspaces \(azure\-playwright\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Plivo \(plivo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Playwright Workspaces \(azure\-playwright\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Plivo \(plivo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | Pony ORM \(pony\-orm\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Portkey \(portkey\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | PostgreSQL \(postgresql\) | 🟩 | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟩 | 🟩 |
 | PostHog \(posthog\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Postmark \(postmark\) | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Power BI Embedded \(azure\-power\-bi\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Power BI Embedded \(azure\-power\-bi\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Prometheus \(prometheus\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Protocol Buffers \(protobuf\) | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
 | PubNub \(pubnub\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Pulumi \(pulumi\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Pure Storage \(pure\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Pusher \(pusher\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Pulumi \(pulumi\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Pure Storage \(pure\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Pusher \(pusher\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Pydantic AI \(pydantic\-ai\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Qdrant \(qdrant\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Qdrant \(qdrant\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Qualtrics \(qualtrics\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| QuickBooks \(quickbooks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Qumulo \(qumulo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| QuickBooks \(quickbooks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Qumulo \(qumulo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Ramp \(ramp\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Range Labs \(range\-labs\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Raygun \(raygun\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
-| Razorpay \(razorpay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Recombee \(recombee\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Recurly \(recurly\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Raygun \(raygun\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Razorpay \(razorpay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Recombee \(recombee\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Recurly \(recurly\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Redis \(redis\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Regula \(regula\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| Replicate \(replicate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
-| Replit \(replit\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Resend \(resend\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Replicate \(replicate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
+| Replit \(replit\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
+| Resend \(resend\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Revolut \(revolut\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ |
+| Rig \(rig\) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ |
 | RingCentral \(ringcentral\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Rippling \(rippling\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | RocketReach \(rocketreach\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Rollbar \(rollbar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Rollbar \(rollbar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | RudderStack \(rudderstack\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 |
 | Rutter \(rutter\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Sage \(sage\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
-| Salesforce \(salesforce\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Salesforce \(salesforce\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Sanity \(sanity\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
 | SAP \(sap\) | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| SAP HANA \(sap\-hana\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| SAP NetWeaver \(sap\-netweaver\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| SAP HANA \(sap\-hana\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| SAP NetWeaver \(sap\-netweaver\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | SAP SuccessFactors \(sap\-successfactors\) | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Satori Cyber \(satori\-cyber\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Sauce Labs \(sauce\-labs\) | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| Segment \(segment\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Segment \(segment\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Semantic Kernel \(semantic\-kernel\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Sendbird \(sendbird\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | 🟩 |
-| SendGrid \(sendgrid\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| SendGrid \(sendgrid\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Sentry \(sentry\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Session Storage \(session\-storage\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | ShareFile \(sharefile\) | ⬜ | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| SharePoint \(sharepoint\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Shippo \(shippo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 | 🟥 |
+| SharePoint \(sharepoint\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
+| Shippo \(shippo\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Shopify \(shopify\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 |
 | Sift \(sift\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 |
 | Sinch \(sinch\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| Slack \(slack\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
+| Slack \(slack\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Smartsheet \(smartsheet\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Smarty \(smarty\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Snapchat \(snapchat\) | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟩 |
-| Snowflake \(snowflake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Snowflake \(snowflake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Snowplow \(snowplow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Snyk \(snyk\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | SOAP \(soap\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
-| Split Software \(split\-software\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
-| Splunk \(splunk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Split Software \(split\-software\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Splunk \(splunk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | SpotDraft \(spotdraft\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Spotify \(spotify\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | SQL Database \(sql\-db\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -808,7 +815,7 @@ Generated: 2026-11-24 16:53:29
 | SQLAlchemy \(sqlalchemy\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | SQLite \(sqlite\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | SQLModel \(sqlmodel\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Square \(square\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Square \(square\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Standard Error \(stderr\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Standard Output \(stdout\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Statsig \(statsig\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -820,14 +827,14 @@ Generated: 2026-11-24 16:53:29
 | Supabase \(supabase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
 | SurveyMonkey \(surveymonkey\) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Tableau \(tableau\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| TaxJar \(taxjar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| TaxJar \(taxjar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Telegram \(telegram\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Telesign \(telesign\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| Telnyx \(telnyx\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Telnyx \(telnyx\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Tenable \(tenable\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Terraform \(terraform\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Terraform \(terraform\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Terrific \(terrific\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| TestMu AI \(testmu\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| TestMu AI \(testmu\-ai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | ThoughtSpot \(thoughtspot\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Thrift \(thrift\) | 🟥 | 🟥 | 🟩 | 🟥 | 🟥 | 🟥 | 🟩 | 🟥 |
 | TiDB \(tidb\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -836,9 +843,9 @@ Generated: 2026-11-24 16:53:29
 | Together AI \(together\-ai\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Tortoise ORM \(tortoise\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Totango \(totango\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Trello \(trello\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Trello \(trello\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | TrueLayer \(truelayer\) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | 🟩 |
-| Twilio \(twilio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
+| Twilio \(twilio\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Typeform \(typeform\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Typesense \(typesense\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | UiPath \(uipath\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -855,7 +862,7 @@ Generated: 2026-11-24 16:53:29
 | Weaviate \(weaviate\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | Webflow \(webflow\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | WebSocket \(websocket\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Weights &amp; Biases \(weights\-and\-biases\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
+| Weights &amp; Biases \(weights\-and\-biases\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | WooCommerce \(woocommerce\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Wootric \(wootric\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | WordPress \(wordpress\) | ⬜ | 🟩 | 🟨 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
@@ -863,8 +870,8 @@ Generated: 2026-11-24 16:53:29
 | WorkOS \(workos\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | xAI \(xai\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Xero \(xero\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
-| Yandex Cloud \(yandex\) | 🟨 | 🟩 | 🟨 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
-| Zendesk \(zendesk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
+| Yandex Cloud \(yandex\) | 🟨 | 🟩 | 🟨 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Zendesk \(zendesk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Zendesk Sell \(zendesk\-sell\) | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | ZeroBounce \(zerobounce\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Zoho \(zoho\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | 🟩 |

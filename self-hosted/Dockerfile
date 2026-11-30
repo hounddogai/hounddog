@@ -4,6 +4,10 @@
 FROM rust:1-slim-bookworm AS backend-chef
 ARG CARGO_BUILD_JOBS=2
 ENV CARGO_BUILD_JOBS=$CARGO_BUILD_JOBS
+# curve25519-dalek 4's AVX-512 backend miscomputes scalar multiplications (RUSTSEC-2026-0620), and crypto_box, which
+# seals CI export tokens, has no release on the fixed 5.1 yet, so x86_64 builds take its serial backend. Remove this once
+# crypto_box depends on curve25519-dalek 5.1 or later.
+ENV CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS='--cfg curve25519_dalek_backend="serial"'
 WORKDIR /build
 # The toolchain file names the Rust channel; rustup installs it here, once per change of the file.
 COPY rust-toolchain.toml ./
