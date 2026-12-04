@@ -2,7 +2,7 @@
 
 set -e
 
-# The first argument selects the API, pgqueue worker, Caddy, or an administrative binary.
+# The first argument selects the API, PGQueue worker, Caddy, or an administrative binary.
 role="${1:-api}"
 
 case "$role" in
@@ -18,7 +18,7 @@ api)
 worker)
     shift
     wait-for-db
-    echo "Starting pgqueue worker ..."
+    echo "Starting PGQueue worker ..."
     exec worker "$@"
     ;;
 caddy)

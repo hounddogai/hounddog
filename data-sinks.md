@@ -1,6 +1,6 @@
 # HoundDog.ai Data Sinks
 
-Generated: 2026-11-30 03:35:22
+Generated: 2026-12-04 19:15:40
 
 🟩 Supported  🟨 Partially Supported  🟥 Not Supported Yet  ⬜ Not Applicable
 
@@ -23,11 +23,11 @@ Generated: 2026-11-30 03:35:22
 | Airtable \(airtable\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Akamai \(akamai\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Algolia \(algolia\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
-| Amplitude \(amplitude\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 |
+| Amplitude \(amplitude\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟩 |
 | Anthropic \(anthropic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Apache Hive \(hive\) | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | Apache Kafka \(kafka\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | 🟩 |
-| AppDynamics \(appdynamics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 |
+| AppDynamics \(appdynamics\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | AppsFlyer \(appsflyer\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 |
 | AppSignal \(appsignal\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Appwrite \(appwrite\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -37,7 +37,7 @@ Generated: 2026-11-30 03:35:22
 | Astronomer.io \(astro\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | Atlassian \(atlassian\) | 🟥 | 🟥 | 🟥 | 🟥 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Atlassian Jira \(atlassian\-jira\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Auth0 \(auth0\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Auth0 \(auth0\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Authorize.Net \(authorize\-net\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | AutoGen \(autogen\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Avalara \(avalara\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
@@ -359,10 +359,10 @@ Generated: 2026-11-30 03:35:22
 | Bitly \(bitly\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | BoldSign \(boldsign\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Box \(box\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
-| Braintree \(braintree\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Braintree \(braintree\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Braze \(braze\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | Brevo \(brevo\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
-| Bugsnag \(bugsnag\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Bugsnag \(bugsnag\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Bullhorn \(bullhorn\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Calendly \(calendly\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Campaign Monitor \(campaign\-monitor\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
@@ -410,7 +410,7 @@ Generated: 2026-11-30 03:35:22
 | CrowdStrike \(crowdstrike\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Customer.io \(customer\-io\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
 | Databricks \(databricks\) | 🟩 | 🟥 | 🟩 | 🟥 | 🟩 | 🟥 | 🟥 | ⬜ |
-| Datadog \(datadog\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Datadog \(datadog\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Datafold \(datafold\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Deel \(deel\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Deepgram \(deepgram\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
@@ -442,7 +442,7 @@ Generated: 2026-11-30 03:35:22
 | Environment Variables \(env\) | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Eventbrite \(eventbrite\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Expedia \(expedia\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| Facebook \(facebook\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 |
+| Facebook \(facebook\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟩 |
 | Fastly \(fastly\) | ⬜ | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 | ⬜ |
 | Favro \(favro\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Figma \(figma\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -450,7 +450,7 @@ Generated: 2026-11-30 03:35:22
 | Finch \(finch\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
 | Firebase \(google\-firebase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Fivetran \(fivetran\) | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
-| Flagsmith \(flagsmith\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Flagsmith \(flagsmith\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Foundry Tools \(azure\-ai\-services\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟥 |
 | FreshBooks \(freshbooks\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Freshdesk \(freshdesk\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -598,13 +598,13 @@ Generated: 2026-11-30 03:35:22
 | Google GenAI \(google\-genai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
 | Google Gmail \(google\-gmail\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Health \(google\-health\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| Google Maps \(google\-maps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Google Maps \(google\-maps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Meet \(google\-meet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google SecOps \(google\-cloud\-chronicle\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Google Sheets \(google\-sheets\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Shopping \(google\-shopping\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Tag Manager \(google\-tag\-manager\) | 🟥 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
-| Google Wallet \(google\-wallet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Google Wallet \(google\-wallet\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google Workspace \(google\-workspace\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Google YouTube \(google\-youtube\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Gorgias \(gorgias\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -612,7 +612,7 @@ Generated: 2026-11-30 03:35:22
 | GraphQL \(graphql\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 |
 | Greenhouse \(greenhouse\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Groq \(groq\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
-| gRPC \(grpc\) | 🟥 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| gRPC \(grpc\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Gusto \(gusto\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Healthcare agent service \(azure\-health\-bot\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Heap \(heap\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
@@ -628,10 +628,10 @@ Generated: 2026-11-30 03:35:22
 | IBM \(ibm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | ID.me \(id\-me\) | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Increase \(increase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Infobip \(infobip\) | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Infobip \(infobip\) | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Informatica \(informatica\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Instana \(instana\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟩 |
-| Intercom \(intercom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Intercom \(intercom\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Ironclad \(ironclad\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Iterable \(iterable\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | Jamf \(jamf\) | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
@@ -650,7 +650,7 @@ Generated: 2026-11-30 03:35:22
 | Langfuse \(langfuse\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | LangGraph \(langgraph\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | LangSmith \(langsmith\) | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |
-| LaunchDarkly \(launchdarkly\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| LaunchDarkly \(launchdarkly\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Lever \(lever\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Linear \(linear\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | LiteLLM \(litellm\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -702,7 +702,7 @@ Generated: 2026-11-30 03:35:22
 | Napster \(napster\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Neon \(neon\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟥 |
 | NeverBounce \(neverbounce\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| New Relic \(new\-relic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| New Relic \(new\-relic\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | NGINX \(nginx\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Notion \(notion\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
 | Novu \(novu\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
@@ -717,8 +717,8 @@ Generated: 2026-11-30 03:35:22
 | Onfido \(onfido\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
 | OpenAI \(openai\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | OpenRouter \(openrouter\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
-| OpenTelemetry \(opentelemetry\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| Optimizely \(optimizely\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| OpenTelemetry \(opentelemetry\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
+| Optimizely \(optimizely\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Oracle Database@GCP \(google\-cloud\-oracledb\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Oracle DB \(oracle\-db\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Oracle NetSuite \(oracle\-netsuite\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -730,7 +730,7 @@ Generated: 2026-11-30 03:35:22
 | PagerDuty \(pagerduty\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Palo Alto Networks \(palo\-alto\-networks\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | PandaDoc \(pandadoc\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
-| PayPal \(paypal\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| PayPal \(paypal\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Peewee \(peewee\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Perplexity \(perplexity\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |
 | Personio \(personio\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -752,7 +752,7 @@ Generated: 2026-11-30 03:35:22
 | PubNub \(pubnub\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Pulumi \(pulumi\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Pure Storage \(pure\-storage\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Pusher \(pusher\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Pusher \(pusher\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Pydantic AI \(pydantic\-ai\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Qdrant \(qdrant\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Qualtrics \(qualtrics\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
@@ -764,7 +764,7 @@ Generated: 2026-11-30 03:35:22
 | Razorpay \(razorpay\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Recombee \(recombee\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Recurly \(recurly\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
-| Redis \(redis\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Redis \(redis\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Regula \(regula\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Replicate \(replicate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Replit \(replit\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
@@ -774,7 +774,7 @@ Generated: 2026-11-30 03:35:22
 | RingCentral \(ringcentral\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Rippling \(rippling\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | RocketReach \(rocketreach\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Rollbar \(rollbar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Rollbar \(rollbar\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | RudderStack \(rudderstack\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 |
 | Rutter \(rutter\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Sage \(sage\) | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -796,17 +796,17 @@ Generated: 2026-11-30 03:35:22
 | SharePoint \(sharepoint\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Shippo \(shippo\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Shopify \(shopify\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | 🟩 | ⬜ | 🟩 |
-| Sift \(sift\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 |
+| Sift \(sift\) | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | 🟩 |
 | Sinch \(sinch\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Slack \(slack\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | Smartsheet \(smartsheet\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Smarty \(smarty\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Snapchat \(snapchat\) | 🟩 | ⬜ | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | 🟩 |
 | Snowflake \(snowflake\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Snowplow \(snowplow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Snowplow \(snowplow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Snyk \(snyk\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | SOAP \(soap\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
-| Split Software \(split\-software\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 |
+| Split Software \(split\-software\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | Splunk \(splunk\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | 🟩 |
 | SpotDraft \(spotdraft\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Spotify \(spotify\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
@@ -822,7 +822,7 @@ Generated: 2026-11-30 03:35:22
 | Stitch \(stitch\) | 🟩 | ⬜ | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Strapi \(strapi\) | 🟩 | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
 | Stream \(getstream\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 |
-| Stripe \(stripe\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| Stripe \(stripe\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟩 |
 | Stytch \(stytch\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Supabase \(supabase\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | 🟩 |
 | SurveyMonkey \(surveymonkey\) | ⬜ | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |

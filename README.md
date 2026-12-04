@@ -167,7 +167,7 @@ We recommend the Markdown Viewer Chrome extension for viewing reports (see
 ### More Options
 
 ```sh
-hounddog scan --output-format=json                # Results as versioned JSON (also sarif, markdown, and agent)
+hounddog scan --output-format=json                # Results as versioned JSON (also sarif and markdown)
 hounddog data-elements list --output-format=html  # Supported data elements (HTML)
 hounddog data-sinks list --output-format=html     # Supported data sinks (HTML)
 hounddog [SUBCOMMAND] --help                      # All subcommands and options

@@ -30,8 +30,7 @@ RUN cargo install --locked --path crates/server --root /out --target-dir target 
 
 FROM node:26-alpine AS frontend-build
 WORKDIR /frontend
-COPY crates/server/ui/package.json crates/server/ui/pnpm-lock.yaml crates/server/ui/pnpm-workspace.yaml \
-    crates/server/ui/.pnpmfile.mjs ./
+COPY crates/server/ui/package.json crates/server/ui/pnpm-lock.yaml crates/server/ui/pnpm-workspace.yaml ./
 COPY crates/server/ui/patches ./patches
 # Node ships without Corepack since version 25, so npm installs the pnpm that package.json names.
 RUN npm install --global "$(node --print 'require("./package.json").packageManager')"
