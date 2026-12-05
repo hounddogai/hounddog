@@ -355,6 +355,31 @@
     }
     $env:Path = (@($Directory) + @($env:Path.Split(';') | Where-Object { & $IsOther $_ })) -join ';'
 
+    # Windows puts the system's PATH before the user's, so a CLI installed for every user runs in new terminals instead
+    # of one installed for this user.
+    $Shadowing = ''
+    if (-not $IsShared) {
+        $MachinePath = [string][Environment]::GetEnvironmentVariable('Path', 'Machine')
+        foreach ($Entry in $MachinePath.Split(';')) {
+            if (-not (& $IsOther $Entry)) {
+                continue
+            }
+            try {
+                $Candidate = Join-Path $Entry 'hounddog.exe'
+                if (Test-Path -LiteralPath $Candidate -PathType Leaf) {
+                    $Shadowing = $Candidate
+                    break
+                }
+            } catch {
+                # A folder whose name no path can hold finds nothing.
+            }
+        }
+    }
+    if ($Shadowing) {
+        Write-Host "Another HoundDog.ai CLI, $Shadowing, comes first on the system's PATH, so new terminals run it."
+        Write-Host 'Uninstall it as an administrator, or run this script again as one to upgrade it.'
+    }
+
     # This session finds the CLI too, so the next steps need no new terminal.
     Write-Host ''
     Write-Host 'HoundDog.ai CLI is installed. Next:'

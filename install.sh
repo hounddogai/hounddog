@@ -15,9 +15,10 @@
 # version keeps a folder, versions/<version>, and bin/hounddog names the current one, which `hounddog update` repoints
 # to update the CLI in place. A plain binary that an earlier installer put there becomes the link. Run as root, the
 # script installs the CLI for every user, as a plain binary in /usr/local/bin or HOUNDDOG_INSTALL_DIR, which never
-# updates itself: running the script again as root upgrades it. Releases have builds for Linux on amd64 and arm64
-# and for macOS on arm64, named hounddog-<os>-<arch>, and a SHA256SUMS file that each download must match before it
-# replaces the installed CLI. Windows installs with install.ps1 instead.
+# updates itself: running the script again as root upgrades it. The script says so when another CLI comes before the
+# folder on the PATH, such as one installed for every user. Releases have builds for Linux on amd64 and arm64 and for
+# macOS on arm64, named hounddog-<os>-<arch>, and a SHA256SUMS file that each download must match before it replaces
+# the installed CLI. Windows installs with install.ps1 instead.
 #
 # HOUNDDOG_INSTALL_BRIEF=1 says only where the CLI went, and how it reaches the PATH, for an installer that runs this
 # one as a step of its own.
@@ -170,7 +171,9 @@ if [ -n "${is_root}" ]; then
 else
     directory="${HOUNDDOG_INSTALL_DIR:-${HOME}/.local/bin}"
 fi
-mkdir -p "${directory}"
+# A folder this user cannot write, such as /usr/local/bin for a user who is not root, would fail at the download.
+{ mkdir -p "${directory}" 2> /dev/null && [ -w "${directory}" ]; } ||
+    fail "Cannot write to $(shorten "${directory}")." 'Set HOUNDDOG_INSTALL_DIR to a folder you can write.'
 # Download beside the destination and rename, so a failed download never replaces a working CLI.
 download="$(mktemp "${directory}/.hounddog.XXXXXX")"
 sums="$(mktemp "${directory}/.hounddog.XXXXXX")"
@@ -262,7 +265,17 @@ say "Downloaded and verified ${cli} for ${os_name} (${arch})." "Installed binary
 # bash reads ~/.bashrc in Linux terminals, which start shells that are not login shells, and ~/.bash_profile in macOS's,
 # which start them. Another shell's user adds the folder by hand.
 case ":${PATH}:" in
-    *":${directory}:"*) next='HoundDog.ai CLI is installed. Next:' ;;
+    *":${directory}:"*)
+        next='HoundDog.ai CLI is installed. Next:'
+        # Another CLI before the folder on the PATH, such as one installed for every user in /usr/local/bin, runs
+        # instead.
+        found="$(command -v hounddog 2> /dev/null)" || found=''
+        if [ -n "${found}" ] && ! [ "${found}" -ef "${directory}/hounddog" ]; then
+            printf '%s\n' "Another HoundDog.ai CLI, $(shorten "${found}"), comes first on your PATH." \
+                "Remove it, or put ${shown} before $(shorten "${found%/*}") on your PATH."
+            next='HoundDog.ai CLI is installed. Once it comes first on your PATH:'
+        fi
+        ;;
     *)
         # The folder as the profile names it, under $HOME when it is there, so the line reads the same for every user.
         entry="${directory}"
