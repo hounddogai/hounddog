@@ -74,7 +74,8 @@ status.
 
 Follow the
 [self-hosted platform installation instructions](https://github.com/hounddogai/hounddog/tree/main/self-hosted). The
-platform runs in lightweight Docker containers on a developer's machine (ideal for POCs) and includes the CLI scanner.
+platform runs in lightweight Docker containers (`hounddogai/hounddog-self-hosted`) on a developer's machine (ideal for
+POCs) and includes the CLI scanner.
 
 [Enable the AI integration](https://docs.hounddog.ai/platform/ai-settings/) with your organization's API key for the
 full experience: the scanner discovers, AI reasons over the detected flows, and you query the results in plain English.

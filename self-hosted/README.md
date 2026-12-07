@@ -1,9 +1,9 @@
 # HoundDog.ai Self-Hosted
 
-Run HoundDog.ai in your own environment. The scripts in `self-hosted/scripts` run from any folder. Each installation
-keeps its `compose.yaml`, its settings, and its backups in `~/.hounddog/self-hosted/<name>`
-(`~/.hounddog/self-hosted/hounddog` by default), so the scripts in any clone can find it. Run them as the user who
-installed it.
+Run HoundDog.ai in your own environment with the `hounddogai/hounddog-self-hosted` Docker image. The scripts in
+`self-hosted/scripts` run from any folder. Each installation keeps its `compose.yaml`, its settings, and its backups in
+`~/.hounddog/self-hosted/<name>` (`~/.hounddog/self-hosted/hounddog` by default), so the scripts in any clone can find
+it. Run them as the user who installed it.
 
 ## Requirements
 
@@ -130,10 +130,10 @@ Then upgrade from your clone:
 git pull && ./self-hosted/scripts/upgrade.sh
 ```
 
-HoundDog.ai runs the latest release unless `HOUNDDOG_IMAGE_TAG` in its `.env` names another, such as `1.4.0`. If a
-prerequisite or migration check fails, existing containers keep running. If migration, rule update, or startup fails
-after the services stop, HoundDog.ai stays stopped. Fix the reported error and run `./self-hosted/scripts/upgrade.sh`
-again, or go back to the previous version.
+HoundDog.ai runs the latest `hounddogai/hounddog-self-hosted` release unless `HOUNDDOG_IMAGE_TAG` in its `.env` names
+another, such as `1.4.0`. If a prerequisite or migration check fails, existing containers keep running. If migration,
+rule update, or startup fails after the services stop, HoundDog.ai stays stopped. Fix the reported error and run
+`./self-hosted/scripts/upgrade.sh` again, or go back to the previous version.
 
 The upgrade refuses a release older than the one running. To go back to one, first set `HOUNDDOG_IMAGE_TAG` in `.env` to
 that release, then restore the database backup made before upgrading from it into an empty database, as below: its last
