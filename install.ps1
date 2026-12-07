@@ -1,12 +1,12 @@
 # Installs the HoundDog.ai CLI on Windows from its GitHub releases, or from HoundDog.ai's copy of them on Google Cloud
 # when GitHub does not answer, in PowerShell. The latest release:
 #
-#   irm https://raw.githubusercontent.com/hounddogai/hounddog/main/install.ps1 | iex
+#   irm https://hounddog.ai/install.ps1 | iex
 #
 # Or a version, which then stays: it turns the CLI's automatic updates off, and installing the latest release turns
 # them on again:
 #
-#   $Script = irm https://raw.githubusercontent.com/hounddogai/hounddog/main/install.ps1
+#   $Script = irm https://hounddog.ai/install.ps1
 #   & ([scriptblock]::Create($Script)) -Version 4.0.0
 #
 # The CLI installs to %LOCALAPPDATA%\hounddog\bin, or to HOUNDDOG_INSTALL_DIR, and the folder goes first on the user's
@@ -32,7 +32,7 @@
     # The progress bar slows downloads in Windows PowerShell several times over.
     $ProgressPreference = 'SilentlyContinue'
 
-    $Scripts = 'https://raw.githubusercontent.com/hounddogai/hounddog/main'
+    $Scripts = 'https://hounddog.ai'
     $Version = ''
     $IsVersionGiven = $false
     for ($Index = 0; $Index -lt $Arguments.Count; $Index++) {

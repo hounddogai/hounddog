@@ -3,12 +3,12 @@
 # Installs the HoundDog.ai CLI from its GitHub releases, or from HoundDog.ai's copy of them on Google Cloud when GitHub
 # does not answer. The latest release:
 #
-#   curl -fsSL https://raw.githubusercontent.com/hounddogai/hounddog/main/install.sh | sh
+#   curl -fsSL https://hounddog.ai/install.sh | sh
 #
 # Or a version, which then stays: it turns the CLI's automatic updates off, and installing the latest release turns
 # them on again:
 #
-#   curl -fsSL https://raw.githubusercontent.com/hounddogai/hounddog/main/install.sh | sh -s -- --version 4.0.0
+#   curl -fsSL https://hounddog.ai/install.sh | sh -s -- --version 4.0.0
 #
 # The CLI installs to ~/.local/bin, or to HOUNDDOG_INSTALL_DIR, which goes on the PATH in the profile of the user's
 # shell, zsh, bash, or fish, unless it is already there. The command there is a link into ~/.hounddog, where each
@@ -73,7 +73,7 @@ bold='' reset=''
 if [ -t 1 ] && [ "${TERM:-dumb}" != dumb ] && [ -z "${NO_COLOR:-}" ]; then
     bold="$(printf '\033[1m')" reset="$(printf '\033[0m')"
 fi
-scripts='https://raw.githubusercontent.com/hounddogai/hounddog/main'
+scripts='https://hounddog.ai'
 usage() {
     printf '%s\n' "Usage: curl -fsSL ${scripts}/install.sh | sh -s -- [--version <version>]" '' \
         '  -v, --version <version>  Install a specific version, such as 1.2.3 or 1.2.3-beta.1, and turn' \

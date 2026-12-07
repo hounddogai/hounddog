@@ -1,12 +1,15 @@
 # HoundDog.ai Self-Hosted.
 #
-# Quick start:
-#   1. ./install.sh (generates the configuration and starts Docker Compose)
-#   2. Open http://localhost:3300 and use HOUNDDOG_SETUP_KEY from .env to create your
+# Quick start, from the root of the clone:
+#   1. ./self-hosted/scripts/install.sh (copies this file to ~/.hounddog/self-hosted/hounddog, writes .env there with
+#      secrets and a setup key, starts the services, and installs the CLI)
+#   2. Open http://localhost:3300 and use the one-time HOUNDDOG_SETUP_KEY printed by the installer to create your
 #      organization and owner account.
+# Upgrade with ./self-hosted/scripts/upgrade.sh, and remove HoundDog.ai Self-Hosted with
+# ./self-hosted/scripts/uninstall.sh. The scripts run the same from any folder.
 #
 # Scale the API and worker horizontally with:
-#   docker compose up -d --scale api=3 --scale worker=2
+#   docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml up --detach --wait --scale api=3 --scale worker=2
 #
 # Point the CLI at the same public URL as the web app:
 #   HOUNDDOG_ENV=self-hosted HOUNDDOG_URL=http://localhost:3300 HOUNDDOG_API_KEY=<api key> hounddog scan ...
@@ -17,8 +20,9 @@
 # Caddy limits sign-in, setup, and password attempts per client IP address. Behind a reverse proxy, set
 # HOUNDDOG_TRUSTED_PROXIES so the limit applies to each client instead of the proxy (see .env.example).
 
-# Keep the stack grouped under this parent project name in Docker Compose and Docker Desktop.
-name: hounddog-self-hosted
+# Keep the stack grouped under this project name in Docker Compose and Docker Desktop. COMPOSE_PROJECT_NAME overrides
+# it, which install.sh writes to .env, so that each installation has a project, containers, and volumes of its own.
+name: hounddog
 
 # Shared definition for the containers running the hounddogai/hounddog-self-hosted image; the role is
 # selected by `command`.
@@ -26,11 +30,11 @@ x-hounddog-self-hosted: &hounddog-self-hosted
   image: hounddogai/hounddog-self-hosted:${HOUNDDOG_IMAGE_TAG:-latest}
   restart: unless-stopped
   environment: &hounddog-self-hosted-environment
-    HOUNDDOG_SECRET_KEY: ${HOUNDDOG_SECRET_KEY:?is required. Run ./install.sh, or set a stable random string of 50+ characters. Encrypted data derives from it, so it must never change}
+    HOUNDDOG_SECRET_KEY: ${HOUNDDOG_SECRET_KEY:?is required. Run ./self-hosted/scripts/install.sh, or set a stable random string of 50+ characters. Encrypted data derives from it, so it must never change}
     # Required only until the first owner exists, and must start with hd_setup_ when set. Left optional here so
     # configured installations can remove it; first-run setup fails closed when it is empty.
     HOUNDDOG_SETUP_KEY: ${HOUNDDOG_SETUP_KEY:-}
-    HOUNDDOG_POSTGRES_URL: ${HOUNDDOG_POSTGRES_URL:?is required. Run ./install.sh or provide a postgres:// or postgresql:// URL}
+    HOUNDDOG_POSTGRES_URL: ${HOUNDDOG_POSTGRES_URL:?is required. Run ./self-hosted/scripts/install.sh or provide a postgres:// or postgresql:// URL}
     HOUNDDOG_URL: ${HOUNDDOG_URL:-http://localhost:${HOUNDDOG_PORT:-3300}}
     # The CLI API key that the Trial installer generates; first-run setup stores it. Older installers wrote the
     # INITIAL_PERSONAL names instead.
@@ -48,8 +52,8 @@ x-hounddog-self-hosted: &hounddog-self-hosted
 
 services:
   postgres:
-    container_name: hounddog-self-hosted-postgres
-    image: postgres:18.6-alpine
+    container_name: ${COMPOSE_PROJECT_NAME:-hounddog}-postgres
+    image: postgres:18.7-alpine
     profiles: ["postgres"]
     restart: unless-stopped
     environment:
@@ -70,6 +74,13 @@ services:
   api:
     <<: *hounddog-self-hosted
     command: api
+    # `restart: true` makes `docker compose restart` restart it only once PostgreSQL is healthy again, and the worker
+    # once the API is, so neither fails to reach the database while it restarts.
+    depends_on:
+      postgres:
+        condition: service_healthy
+        restart: true
+        required: false
     volumes:
       - hounddog_data:/data
     healthcheck:
@@ -86,9 +97,13 @@ services:
       <<: *hounddog-self-hosted-environment
       # The worker writes "ready" here while it can claim jobs, record their outcomes, and schedule its periodic jobs.
       HOUNDDOG_WORKER_HEALTH_FILE: /tmp/hounddog-worker-health
+    # Let jobs in flight finish: the worker's own shutdown grace is 30 seconds, and its job queue takes up to 17 more to
+    # requeue the jobs it stopped, which a worker killed sooner leaves to its sweeper, using up their attempts.
+    stop_grace_period: 60s
     depends_on:
       api:
         condition: service_healthy
+        restart: true
     volumes:
       - hounddog_data:/data
     healthcheck:
@@ -101,7 +116,7 @@ services:
   # The only service publishing a host port: serves the web UI and proxies /api across API replicas.
   caddy:
     <<: *hounddog-self-hosted
-    container_name: hounddog-self-hosted-caddy
+    container_name: ${COMPOSE_PROJECT_NAME:-hounddog}-caddy
     command: caddy
     # Replaces the shared environment: Caddy needs none of the API's secrets.
     environment:

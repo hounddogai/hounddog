@@ -86,7 +86,7 @@ For use with the cloud platform, or if you prefer results in the console or as M
 **Linux and macOS**
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/hounddogai/hounddog/main/install.sh | sh
+curl -fsSL https://hounddog.ai/install.sh | sh
 ```
 
 The script installs the CLI to `~/.local/bin`, a link into `~/.hounddog`, and adds that folder to your `PATH` in your
@@ -96,7 +96,7 @@ instead.
 **Windows**
 
 ```powershell
-irm https://raw.githubusercontent.com/hounddogai/hounddog/main/install.ps1 | iex
+irm https://hounddog.ai/install.ps1 | iex
 ```
 
 The script installs the CLI to `%LOCALAPPDATA%\hounddog\bin`, or for all users to `%ProgramFiles%\hounddog\bin` when run
@@ -106,11 +106,11 @@ as an administrator, and adds it to the `PATH`. You can also download a binary, 
 To install a given version, which then stays:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/hounddogai/hounddog/main/install.sh | sh -s -- --version 4.0.0
+curl -fsSL https://hounddog.ai/install.sh | sh -s -- --version 4.0.0
 ```
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/hounddogai/hounddog/main/install.ps1))) -Version 4.0.0
+& ([scriptblock]::Create((irm https://hounddog.ai/install.ps1))) -Version 4.0.0
 ```
 
 Otherwise, the CLI keeps itself up to date: at most once a day, a command downloads a newer release in the background
@@ -122,11 +122,14 @@ automatic updates off for one command or a whole environment.
 ### Uninstallation
 
 Remove the CLI, its configuration, which can hold API keys, and its local scan state, which holds copies of scanned
-source files:
+source files. Self-hosted installations live in `~/.hounddog/self-hosted` and are left intact; remove them with
+`./self-hosted/scripts/uninstall.sh`.
 
 ```sh
 # Linux and macOS
-rm -rf ~/.local/bin/hounddog ~/.hounddog ~/.config/hounddog ~/.local/share/hounddog
+rm -rf ~/.local/bin/hounddog ~/.hounddog/bin ~/.hounddog/versions ~/.hounddog/settings.json \
+  ~/.hounddog/updates.json ~/.hounddog/updates.lock ~/.config/hounddog ~/.local/share/hounddog
+rmdir ~/.hounddog 2> /dev/null || true
 sudo rm -f /usr/local/bin/hounddog  # Only if installed as root
 
 # Windows

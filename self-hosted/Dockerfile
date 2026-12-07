@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Build from the private monorepo root with -f public/self-hosted/Dockerfile.
-# cargo-chef compiles the backend dependencies in their own layer, as in docker/platform/Dockerfile.
+# cargo-chef compiles the backend dependencies in their own layer, as in docker/cloud/Dockerfile.
 FROM rust:1-slim-bookworm AS backend-chef
 ARG CARGO_BUILD_JOBS=2
 ENV CARGO_BUILD_JOBS=$CARGO_BUILD_JOBS
@@ -40,7 +40,7 @@ RUN pnpm run build --mode self-hosted
 
 # Stock Caddy cannot rate limit, so xcaddy adds the caddy-ratelimit module. The module's only tag (v0.1.0, 2024)
 # predates its Caddyfile validation and ipv6_prefix, so it is pinned to a commit on its main branch.
-FROM caddy:2.11.7-builder AS caddy
+FROM caddy:2.11.9-builder AS caddy
 RUN xcaddy build --output /usr/bin/caddy \
     --with github.com/mholt/caddy-ratelimit@v0.1.1-0.20260612195517-5625512f24f6
 

@@ -1,6 +1,5 @@
-# The configuration install.sh generates, and the backups reset.sh and uninstall.sh keep, which hold secrets, and the
-# version upgrade.sh upgraded from.
+# The configuration of the services when they run from this folder, which holds secrets. scripts/install.sh writes its
+# own to ~/.hounddog/self-hosted instead.
 .env
 .env.tmp.*
 .env.backup.*
-.upgrade-previous-version
