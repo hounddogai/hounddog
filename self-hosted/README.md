@@ -84,9 +84,12 @@ Owners and admins add users in Settings > Users, which gives each new user a tem
 sign-in. Owners and admins also reset passwords there, except that only owners reset the passwords of admins and other
 owners.
 
-After 10 failed sign-ins in a row to the same email address from one IP address, that address cannot sign in to it for
-15 minutes. Sign-ins from other addresses still work, and resetting the password lifts the lock. Settings > Users shows
-which users are locked, and the Audit Log records sign-ins, failed sign-ins, locks, sign-outs, and password changes.
+After 5 failed sign-ins to the same email address from one client address (IPv4 or IPv6 `/48`), further attempts from
+that address wait with exponential backoff from 1 minute up to 1 hour. After 50 failed sign-ins to an email address
+across all addresses (or 5 when client addresses are hidden), that address locks across all networks with the same
+backoff, and 20 failed sign-ins per hour from one client address across all emails trigger a short backoff capped at 5
+minutes. Resetting the password lifts the account's locks. Settings > Users shows which users are locked, and the Audit
+Log records sign-ins, failed sign-ins, locks, sign-outs, and password changes.
 
 If nobody can reset a password in the web app, for example because the only owner forgot it, issue a temporary password:
 
