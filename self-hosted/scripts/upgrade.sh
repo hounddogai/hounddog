@@ -289,7 +289,12 @@ apis_become_healthy() {
 start_services() {
     local apis="$1" workers="$2"
     shift 2
-    docker compose up --detach "$@" --scale "api=${apis}" api || return
+    # The upgrade ran the initializer explicitly while services were stopped.
+    if [ "$from" = "$release" ]; then
+        docker compose up --detach "$@" --scale "api=${apis}" api || return
+    else
+        docker compose up --detach --no-deps "$@" --scale "api=${apis}" api || return
+    fi
     apis_become_healthy || { echo "The API containers did not become healthy."; return 1; }
     docker compose up --detach --wait --wait-timeout 300 --no-deps "$@" --scale "worker=${workers}" worker caddy
 }
@@ -301,7 +306,7 @@ check_migrations() {
     if grep -qx postgres <<< "$services"; then
         docker compose up --detach --wait --no-recreate postgres || return
     fi
-    docker compose run --rm --no-deps --no-TTY api migrate --check || check_status=$?
+    docker compose run --rm --no-deps --no-TTY initialize migrate --check || check_status=$?
     if [ "$check_status" -ne 0 ] && [ "$check_status" -ne 2 ]; then
         return "$check_status"
     fi
@@ -310,8 +315,7 @@ check_migrations() {
 # Stops Caddy, API, and worker, then applies migrations and scan rules with the pulled release.
 migrate_and_update_rules() {
     docker compose stop --timeout 900 caddy api worker || return
-    docker compose run --rm --no-deps --no-TTY api migrate || return
-    docker compose run --rm --no-deps --no-TTY api update-rules
+    docker compose run --rm --no-deps --no-TTY initialize
 }
 
 name="${COMPOSE_PROJECT_NAME:-}"
@@ -355,7 +359,7 @@ unset COMPOSE_PROFILES HOUNDDOG_SECRET_KEY HOUNDDOG_SETUP_KEY HOUNDDOG_POSTGRES_
     HOUNDDOG_INITIAL_API_KEY_PREFIX HOUNDDOG_INITIAL_PERSONAL_API_KEY_ID HOUNDDOG_INITIAL_PERSONAL_API_KEY_HASH \
     HOUNDDOG_INITIAL_PERSONAL_API_KEY_PREFIX HOUNDDOG_API_DOCS HOUNDDOG_MODEL_CATALOG_URL \
     HOUNDDOG_AUTH_RATE_LIMIT_EVENTS HOUNDDOG_AUTH_RATE_LIMIT_WINDOW HOUNDDOG_TRUSTED_PROXIES \
-    POSTGRES_DB POSTGRES_USER POSTGRES_PASSWORD
+    HOUNDDOG_DB_ENDPOINT HOUNDDOG_DB_API_PASSWORD HOUNDDOG_DB_WORKER_PASSWORD POSTGRES_DB POSTGRES_USER POSTGRES_PASSWORD
 project="$(sed -n 's/^COMPOSE_PROJECT_NAME=//p' .env | tail -n 1 | tr -d "\"'")"
 export COMPOSE_PROJECT_NAME="${project:-${name}}"
 export COMPOSE_FILE="${installation}/compose.yaml"
@@ -387,6 +391,27 @@ confirm "Upgrade HoundDog.ai Self-Hosted?" y || {
 }
 
 say ""
+# The initializer owns the schema. The two long-running services get independent restricted logins.
+if ! grep -q '^HOUNDDOG_DB_ENDPOINT=' .env; then
+    endpoint="$(sed -n 's/^HOUNDDOG_POSTGRES_URL=.*@//p' .env | tail -n 1 | tr -d "\"'")"
+    case "$endpoint" in
+        "" | *"?password="* | *"&password="* | *"?user="* | *"&user="*)
+            fail "Set HOUNDDOG_DB_ENDPOINT in ${shown}/.env to HOST:PORT/DATABASE without credentials."
+            ;;
+    esac
+    if [[ "$endpoint" == "postgres:5432/\${POSTGRES_DB}" ]]; then
+        printf '\nHOUNDDOG_DB_ENDPOINT=%s\n' "$endpoint" >> .env
+    else
+        printf "\nHOUNDDOG_DB_ENDPOINT='%s'\n" "$endpoint" >> .env
+    fi
+fi
+for setting in HOUNDDOG_DB_API_PASSWORD HOUNDDOG_DB_WORKER_PASSWORD; do
+    if ! grep -q "^${setting}=" .env; then
+        password="$(head -c 32 /dev/urandom | base64 | tr -d '\n=' | tr '+/' '-_')"
+        printf '\n%s=%s\n' "$setting" "$password" >> .env
+    fi
+done
+
 step "Pulling images" docker compose --file "$release_compose" --project-directory "$installation" pull --quiet ||
     fail "Cannot pull images." "Fix the error above, then run ${scripts}/upgrade.sh${name_option} again."
 from="$(running_release)"

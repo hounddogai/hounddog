@@ -36,7 +36,7 @@
 	header @immutable Cache-Control "public, max-age=31536000, immutable"
 	header @revalidated Cache-Control "no-cache"
 
-	# Each sign-in, first-run setup, or password change costs the API over a million PBKDF2 rounds, and signing in
+	# Each login, first-run setup, or password change costs the API over a million PBKDF2 rounds, and logging in
 	# needs no session, so each client address gets a limited number of POSTs under /api/auth/ (logout included).
 	# rate_limit comes from the caddy-ratelimit module and runs before the handlers below. One IPv6 /64 network counts
 	# as one client.

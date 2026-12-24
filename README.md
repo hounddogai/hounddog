@@ -51,7 +51,7 @@ For example, *"Which third-party and AI integrations have confirmed sensitive da
 dataflow graph and returns the relevant integrations, sensitive data elements, repositories, code locations, and risk
 status.
 
-![HoundDog.ai assistant answering a plain-English question with a filtered view of risky third-party and AI dataflows](images/assistant-dataflow-query.png)
+![HoundDog.ai AI Chat answering a plain-English question with a filtered view of risky third-party and AI dataflows](images/assistant-dataflow-query.png)
 
 ## Technical Highlights
 
@@ -222,6 +222,14 @@ or an AI review set on the platform apply.
   every build without uploading. Pass `--local` to scan with the bundled rules only.
 - In CI, a scan that uploads needs Git metadata, which names the scanned repository: with `--no-git`, or outside a Git
   checkout, it fails unless `--no-cloud-upload` skips the upload.
+
+### Error Reports
+
+When the CLI itself fails, such as with a crash, it reports the error to the HoundDog.ai platform it uses with your API
+key: the HoundDog.ai cloud, or your own server if you host the platform, which passes nothing on to HoundDog.ai. A
+report holds the error message, which can name a file, the place in the CLI's own code, the command's name, and the
+CLI's version, operating system, and CI provider. It never holds source code. Pass `--no-error-reports`, or set
+`HOUNDDOG_DISABLE_ERROR_REPORTS=1`, to send none. `--local` scans and scans without an API key never do.
 
 ### Excluded Files
 

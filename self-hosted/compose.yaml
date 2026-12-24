@@ -17,7 +17,7 @@
 # Set HOUNDDOG_PORT to change the published port. Set HOUNDDOG_URL to the public HTTPS origin when
 # deploying behind a reverse proxy. All API requests use /api on that origin.
 #
-# Caddy limits sign-in, setup, and password attempts per client IP address. Behind a reverse proxy, set
+# Caddy limits login, setup, and password attempts per client IP address. Behind a reverse proxy, set
 # HOUNDDOG_TRUSTED_PROXIES so the limit applies to each client instead of the proxy (see .env.example).
 
 # Keep the stack grouped under this project name in Docker Compose and Docker Desktop. COMPOSE_PROJECT_NAME overrides
@@ -34,7 +34,6 @@ x-hounddog-self-hosted: &hounddog-self-hosted
     # Required only until the first owner exists, and must start with hd_setup_ when set. Left optional here so
     # configured installations can remove it; first-run setup fails closed when it is empty.
     HOUNDDOG_SETUP_KEY: ${HOUNDDOG_SETUP_KEY:-}
-    HOUNDDOG_POSTGRES_URL: ${HOUNDDOG_POSTGRES_URL:?is required. Run ./self-hosted/scripts/install.sh or provide a postgres:// or postgresql:// URL}
     HOUNDDOG_URL: ${HOUNDDOG_URL:-http://localhost:${HOUNDDOG_PORT:-3300}}
     # The CLI API key that the Trial installer generates; first-run setup stores it. Older installers wrote the
     # INITIAL_PERSONAL names instead.
@@ -71,12 +70,33 @@ services:
     security_opt:
       - no-new-privileges:true
 
+  initialize:
+    <<: *hounddog-self-hosted
+    command: initialize
+    restart: "no"
+    environment:
+      <<: *hounddog-self-hosted-environment
+      HOUNDDOG_POSTGRES_URL: ${HOUNDDOG_POSTGRES_URL:?is required. Run ./self-hosted/scripts/install.sh or provide a postgres:// or postgresql:// URL}
+      HOUNDDOG_DB_API_PASSWORD: ${HOUNDDOG_DB_API_PASSWORD:?Run the installer to set the API database password}
+      HOUNDDOG_DB_WORKER_PASSWORD: ${HOUNDDOG_DB_WORKER_PASSWORD:?Run the installer to set the worker database password}
+    depends_on:
+      postgres:
+        condition: service_healthy
+        required: false
+    volumes:
+      - hounddog_data:/data
+
   api:
     <<: *hounddog-self-hosted
     command: api
+    environment:
+      <<: *hounddog-self-hosted-environment
+      HOUNDDOG_POSTGRES_URL: postgres://hounddog_api:${HOUNDDOG_DB_API_PASSWORD}@${HOUNDDOG_DB_ENDPOINT:?Set the database endpoint}
     # `restart: true` makes `docker compose restart` restart it only once PostgreSQL is healthy again, and the worker
     # once the API is, so neither fails to reach the database while it restarts.
     depends_on:
+      initialize:
+        condition: service_completed_successfully
       postgres:
         condition: service_healthy
         restart: true
@@ -95,6 +115,7 @@ services:
     command: worker
     environment:
       <<: *hounddog-self-hosted-environment
+      HOUNDDOG_POSTGRES_URL: postgres://hounddog_worker:${HOUNDDOG_DB_WORKER_PASSWORD}@${HOUNDDOG_DB_ENDPOINT:?Set the database endpoint}
       # The worker writes "ready" here while it can claim jobs, record their outcomes, and schedule its periodic jobs.
       HOUNDDOG_WORKER_HEALTH_FILE: /tmp/hounddog-worker-health
     # Let jobs in flight finish: the worker's own shutdown grace is 30 seconds, and its job queue takes up to 17 more to

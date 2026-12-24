@@ -1,6 +1,6 @@
 # HoundDog.ai Data Sinks
 
-Generated: 2026-12-08 11:35:25
+Generated: 2026-12-24 09:01:35
 
 🟩 Supported  🟨 Partially Supported  🟥 Not Supported Yet  ⬜ Not Applicable
 
@@ -315,7 +315,7 @@ Generated: 2026-12-08 11:35:25
 | Azure Logic Apps \(azure\-logic\-apps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Azure Managed Identities \(azure\-managed\-identity\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Azure Maps \(azure\-maps\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| Azure MariaDB \(azure\-database\-for\-mariadb\) | 🟥 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Azure MariaDB \(azure\-database\-for\-mariadb\) | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Azure Migrate \(azure\-migrate\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Azure ML \(azure\-ml\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Azure Monitor \(azure\-monitor\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
@@ -416,7 +416,7 @@ Generated: 2026-12-08 11:35:25
 | Deepgram \(deepgram\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | ⬜ |
 | DeepL \(deepl\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | DeepSeek \(deepseek\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | 🟩 | ⬜ |
-| Defender EASM \(azure\-defender\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| Defender EASM \(azure\-defender\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ | ⬜ |
 | Defender for Cloud \(azure\-security\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Delighted \(delighted\) | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Dell \(dell\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
@@ -865,7 +865,7 @@ Generated: 2026-12-08 11:35:25
 | Weights &amp; Biases \(weights\-and\-biases\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟥 | ⬜ |
 | WooCommerce \(woocommerce\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Wootric \(wootric\) | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | 🟥 | ⬜ | 🟩 |
-| WordPress \(wordpress\) | ⬜ | 🟩 | 🟨 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
+| WordPress \(wordpress\) | ⬜ | 🟨 | 🟨 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | Workday \(workday\) | 🟩 | ⬜ | 🟨 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | WorkOS \(workos\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | xAI \(xai\) | 🟩 | 🟩 | ⬜ | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ |

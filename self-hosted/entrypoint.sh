@@ -6,12 +6,15 @@ set -e
 role="${1:-api}"
 
 case "$role" in
-api)
+initialize)
     wait-for-db
     echo "Applying database migrations ..."
     migrate
     echo "Updating scan rules ..."
-    update-rules
+    exec update-rules
+    ;;
+api)
+    wait-for-db
     echo "Starting API (port 8800) ..."
     exec api
     ;;

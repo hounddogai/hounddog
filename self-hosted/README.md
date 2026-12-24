@@ -11,6 +11,11 @@ it. Run them as the user who installed it.
 - PostgreSQL 18 or newer for an external database; Trial mode includes PostgreSQL 18
 - At least 4 GB of RAM and 40 GB of disk space
 
+Use a dedicated PostgreSQL cluster. The migration login must own the database and have `CREATEROLE`.
+The installer generates independent passwords for `hounddog_api` and `hounddog_worker`. Only the one-time
+initializer receives the migration login. Both services use restricted roles with row-level security.
+Keep the credentials in the authority of the PostgreSQL URL and put connection options after the database name.
+
 ## Installation
 
 ```shell
@@ -44,7 +49,7 @@ When the installation finishes:
 3. Name your organization and create your owner account.
 4. Connect an AI provider, such as Anthropic or OpenAI, with your own API key, so AI reviews the dataflows each scan
    finds, updating their severity and ignoring false positives. Self-hosted HoundDog.ai has no built-in AI model. You
-   can skip this and connect a provider later in Settings > AI.
+   can skip this and connect a provider later in Settings > AI Integration.
 
 The installer also installs the latest HoundDog CLI, which updates itself. In Trial mode, it configures the CLI with an
 organization API key so you can scan a repository right away:
@@ -59,7 +64,7 @@ you pass `--replace-cli-config`.
 
 The installer's key is an organization API key named "HoundDog CLI": it can scan and upload results, but cannot read or
 change anything else, so it is also the right kind of key for CI. It expires one year after setup. Before then, create a
-new organization API key under API Keys and put it in `HOUNDDOG_API_KEY` in `~/.config/hounddog/.env`.
+new organization API key in Settings > API Keys and put it in `HOUNDDOG_API_KEY` in `~/.config/hounddog/.env`.
 
 ## Configuration
 
@@ -78,33 +83,33 @@ HoundDog.ai reads the list of AI models it offers from `https://hounddog.ai/mode
 new models appear without an upgrade. To offer only the models of the installed version instead, for example on a server
 without internet access, set `HOUNDDOG_MODEL_CATALOG_URL=off` in `.env` and apply it.
 
-## Accounts and Sign-In
+## Accounts and Login
 
 Owners and admins add users in Settings > Users, which gives each new user a temporary password to change at their first
-sign-in. Owners and admins also reset passwords there, except that only owners reset the passwords of admins and other
+login. Owners and admins also reset passwords there, except that only owners reset the passwords of admins and other
 owners.
 
-After 5 failed sign-ins to the same email address from one client address (IPv4 or IPv6 `/48`), further attempts from
-that address wait with exponential backoff from 1 minute up to 1 hour. After 50 failed sign-ins to an email address
+After 5 failed logins to the same email address from one client address (IPv4 or IPv6 `/48`), further attempts from
+that address wait with exponential backoff from 1 minute up to 1 hour. After 50 failed logins to an email address
 across all addresses (or 5 when client addresses are hidden), that address locks across all networks with the same
-backoff, and 20 failed sign-ins per hour from one client address across all emails trigger a short backoff capped at 5
+backoff, and 20 failed logins per hour from one client address across all emails trigger a short backoff capped at 5
 minutes. Resetting the password lifts the account's locks. Settings > Users shows which users are locked, and the Audit
-Log records sign-ins, failed sign-ins, locks, sign-outs, and password changes.
+Log records logins, failed logins, locks, logouts, and password changes.
 
 If nobody can reset a password in the web app, for example because the only owner forgot it, issue a temporary password:
 
 ```shell
-docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml exec api reset-password owner@example.com
+docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml run --rm --no-deps initialize reset-password owner@example.com
 ```
 
-It signs the account out everywhere, lifts its locks, and prints a temporary password, which must be changed at the next
-sign-in.
+It logs the account out everywhere, lifts its locks, and prints a temporary password, which must be changed at the next
+login.
 
 ## Reverse Proxy
 
-HoundDog.ai allows each client IP address 10 sign-in, first-run setup, and password change attempts per minute
+HoundDog.ai allows each client IP address 10 login, first-run setup, and password change attempts per minute
 (`HOUNDDOG_AUTH_RATE_LIMIT_EVENTS` and `HOUNDDOG_AUTH_RATE_LIMIT_WINDOW` in `.env`). Clients whose address it cannot see
-share one limit and one sign-in lock per account, so one of them can block sign-in for all of them:
+share one limit and one login lock per account, so one of them can block login for all of them:
 
 - **Proxy or load balancer on another host:** set `HOUNDDOG_TRUSTED_PROXIES` in `.env` to its IP address or CIDR range.
 - **Proxy on this host:** it connects through the Docker network's gateway, not from `127.0.0.1`. Set
@@ -161,7 +166,7 @@ uninstalling made, into a fresh Trial installation of the same name: stop the se
 since a newer release may have added tables the backup does not drop, load the backup, set `HOUNDDOG_SECRET_KEY` in
 `.env` to the one in the matching `.env.backup.20260101-120000`, start the services, and restore the matching CLI config
 backup (`~/.config/hounddog/.env.backup.20260101-120000`) to `~/.config/hounddog/.env` (or create a new CLI API key
-under API Keys):
+in Settings > API Keys):
 
 ```shell
 cd ~/.hounddog/self-hosted/hounddog
