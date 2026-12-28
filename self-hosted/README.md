@@ -1,20 +1,21 @@
 # HoundDog.ai Self-Hosted
 
-Run HoundDog.ai in your own environment with the `hounddogai/hounddog-self-hosted` Docker image. The scripts in
-`self-hosted/scripts` run from any folder. Each installation keeps its `compose.yaml`, its settings, and its backups in
-`~/.hounddog/self-hosted/<name>` (`~/.hounddog/self-hosted/hounddog` by default), so the scripts in any clone can find
-it. Run them as the user who installed it.
+Run HoundDog.ai in your own environment with the `hounddogai/hounddog-self-hosted` Docker image.
 
 ## Requirements
 
-- Docker with Compose 2.20 or newer
-- PostgreSQL 18 or newer for an external database; Trial mode includes PostgreSQL 18
+- Docker with Docker Compose 2.20 or newer, Git, and curl
 - At least 4 GB of RAM and 40 GB of disk space
+- For a production installation, your own PostgreSQL 18 or newer. A trial installation includes PostgreSQL 18.
 
-Use a dedicated PostgreSQL cluster. The migration login must own the database and have `CREATEROLE`.
-The installer generates independent passwords for `hounddog_api` and `hounddog_worker`. Only the one-time
-initializer receives the migration login. Both services use restricted roles with row-level security.
-Keep the credentials in the authority of the PostgreSQL URL and put connection options after the database name.
+If you bring your own PostgreSQL:
+
+- Give each HoundDog.ai installation a PostgreSQL server of its own, because the two logins that HoundDog.ai creates,
+  `hounddog_api` and `hounddog_worker`, belong to the whole server.
+- The user in the PostgreSQL URL must own the database and have the `CREATEROLE` privilege. HoundDog.ai uses it only to
+  set up and upgrade the database. Its services connect with the two logins, which have fewer privileges.
+- Put the user and password before the host in the URL, percent-encoding their special characters, and any connection
+  options after the database name, such as `postgres://USER:PASSWORD@HOST:PORT/DATABASE?sslmode=require`.
 
 ## Installation
 
@@ -26,57 +27,81 @@ cd hounddog
 
 The installer asks for the installation type and the server's port, 3300 by default:
 
-1. **Trial:** The quickest way to try HoundDog.ai. PostgreSQL is set up locally for you.
-2. **Production:** Connects HoundDog.ai to your own PostgreSQL 18 database. This option requires more setup and
-   maintenance.
+1. **Trial:** The quickest way to try HoundDog.ai. PostgreSQL and the HoundDog CLI are set up for you.
+2. **Production:** Connects HoundDog.ai to your own PostgreSQL. This option requires more setup and maintenance.
 
 To install without questions, such as from a script, give your choices as options:
 
 ```shell
 ./self-hosted/scripts/install.sh --trial --port=3300
-HOUNDDOG_POSTGRES_URL='postgres://USER:PASSWORD@HOST:PORT/DATABASE' ./self-hosted/scripts/install.sh --production
+HOUNDDOG_POSTGRES_URL='postgres://USER:PASSWORD@HOST:PORT/DATABASE' \
+  ./self-hosted/scripts/install.sh --production --port=3300
 ```
 
-`./self-hosted/scripts/install.sh --help` lists every option. Each installation on a computer needs its own Docker
-Compose project name, `hounddog` by default, so give a second installation a different one with `--name`, such as
-`--name=hounddog-2`. The upgrade and uninstall scripts then take the same `--name`.
+`./self-hosted/scripts/install.sh --help` lists every option.
+
+Each installation keeps its `compose.yaml`, its settings, and its backups in `~/.hounddog/self-hosted/<name>`, where the
+upgrade and uninstall scripts of any clone find them. Run these scripts as the user who installed HoundDog.ai. The name
+is also the Docker Compose project name, `hounddog` by default, as in the commands below. To run a second installation
+on the same computer, give it another name, such as `--name=hounddog-2`, and pass the same `--name` to the upgrade and
+uninstall scripts.
 
 When the installation finishes:
 
 1. Open the HoundDog.ai URL printed by the installer, such as `http://localhost:3300`.
-2. Enter the one-time setup key, which starts with `hd_setup_`, printed by the installer when it runs in a terminal and
-   kept as `HOUNDDOG_SETUP_KEY` in `~/.hounddog/self-hosted/hounddog/.env`.
+2. Enter the one-time setup key, which starts with `hd_setup_`. The installer prints it when it runs in a terminal, and
+   keeps it as `HOUNDDOG_SETUP_KEY` in `~/.hounddog/self-hosted/hounddog/.env`.
 3. Name your organization and create your owner account.
 4. Connect an AI provider, such as Anthropic or OpenAI, with your own API key, so AI reviews the dataflows each scan
    finds, updating their severity and ignoring false positives. Self-hosted HoundDog.ai has no built-in AI model. You
    can skip this and connect a provider later in Settings > AI Integration.
 
-The installer also installs the latest HoundDog CLI, which updates itself. In Trial mode, it configures the CLI with an
-organization API key so you can scan a repository right away:
+### HoundDog CLI
+
+The installer also installs the latest HoundDog CLI, which updates itself. A trial installation configures the CLI in
+`~/.config/hounddog/.env`, so you can scan a repository right away:
 
 ```shell
 hounddog scan /path/to/repository
 ```
 
-When `~/.config/hounddog/.env` already points at another server, the installer asks before replacing it and backs it up
-so uninstalling can restore it. When the installer cannot ask, such as in a script, it leaves that config alone unless
-you pass `--replace-cli-config`.
+If that file already points at another server, the installer asks before replacing it, and keeps a backup that
+uninstalling restores. When it cannot ask, such as in a script, it leaves the file alone unless you pass
+`--replace-cli-config`.
 
-The installer's key is an organization API key named "HoundDog CLI": it can scan and upload results, but cannot read or
-change anything else, so it is also the right kind of key for CI. It expires one year after setup. Before then, create a
-new organization API key in Settings > API Keys and put it in `HOUNDDOG_API_KEY` in `~/.config/hounddog/.env`.
+The installer gives the CLI an organization API key named "HoundDog CLI", which expires one year after setup. Before
+then, create a new one in Settings > API Keys, under Organization, and put it in `HOUNDDOG_API_KEY` in the same file. An
+organization API key can scan and upload results, but cannot read or change anything else, so it is also the right kind
+of key for CI.
+
+For a production installation, create an organization API key in the same place, and configure the CLI yourself in
+`~/.config/hounddog/.env`:
+
+```shell
+export HOUNDDOG_ENV='self-hosted'
+export HOUNDDOG_URL='http://localhost:3300'
+export HOUNDDOG_API_KEY='<your-api-key>'
+```
 
 ## Configuration
 
-The installer saves your configuration in `~/.hounddog/self-hosted/hounddog/.env`, and
-[`self-hosted/.env.example`](.env.example) explains every setting. After you change it, apply the changes with
-`docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml up -d`. Each upgrade replaces that `compose.yaml`
-with the clone's, so make changes in `.env`.
+The installer saves your settings in `~/.hounddog/self-hosted/hounddog/.env`, and
+[`self-hosted/.env.example`](.env.example) explains each of them. After you change `.env`, apply it:
+
+```shell
+docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml up --detach --wait
+```
+
+Leave the `compose.yaml` next to it as it is, because each upgrade replaces it with the one in your clone.
 
 Keep a private copy of `HOUNDDOG_SECRET_KEY` from `.env`: it encrypts the credentials that HoundDog.ai stores in its
 database, which cannot be decrypted without it.
 
-By default, HoundDog.ai is reachable from other machines on your network. To allow access only from this machine, set
+If users open HoundDog.ai at another address than `http://localhost:3300`, such as a domain name, set `HOUNDDOG_URL` in
+`.env` to that address. HoundDog.ai uses it for links to itself, such as in Jira tickets, and in the CI configurations
+it generates.
+
+By default, HoundDog.ai is reachable from other computers on your network. To allow access only from this computer, set
 `HOUNDDOG_BIND_ADDRESS=127.0.0.1` in `.env` and apply it.
 
 HoundDog.ai reads the list of AI models it offers from `https://hounddog.ai/model-catalog.json` at most once an hour, so
@@ -86,15 +111,21 @@ without internet access, set `HOUNDDOG_MODEL_CATALOG_URL=off` in `.env` and appl
 ## Accounts and Login
 
 Owners and admins add users in Settings > Users, which gives each new user a temporary password to change at their first
-login. Owners and admins also reset passwords there, except that only owners reset the passwords of admins and other
-owners.
+login. They also reset passwords there, except that only owners can reset the passwords of admins and other owners.
 
-After 5 failed logins to the same email address from one client address (IPv4 or IPv6 `/48`), further attempts from
-that address wait with exponential backoff from 1 minute up to 1 hour. After 50 failed logins to an email address
-across all addresses (or 5 when client addresses are hidden), that address locks across all networks with the same
-backoff, and 20 failed logins per hour from one client address across all emails trigger a short backoff capped at 5
-minutes. Resetting the password lifts the account's locks. Settings > Users shows which users are locked, and the Audit
-Log records logins, failed logins, locks, logouts, and password changes.
+Too many failed logins lock an account, for 1 minute at first, and for twice as long after each further failure:
+
+| Failed Logins                                              | Locked                                 | Longest Lock |
+|------------------------------------------------------------|----------------------------------------|--------------|
+| 5 to one account from one client address                   | That account, for that client address  | 1 hour       |
+| 50 to one account from all client addresses together       | That account, for everyone             | 1 hour       |
+| 20 within an hour from one client address, to any accounts | Every account, for that client address | 5 minutes    |
+
+An IPv6 `/48` network counts as one client address here. When HoundDog.ai
+[cannot see client addresses](#reverse-proxy), 5 failed logins to one account lock it for everyone.
+
+Resetting a user's password lifts the locks on that account. Settings > Users shows which users are locked, and the
+Audit Log records logins, failed logins, locks, logouts, and password changes.
 
 If nobody can reset a password in the web app, for example because the only owner forgot it, issue a temporary password:
 
@@ -107,9 +138,13 @@ login.
 
 ## Reverse Proxy
 
-HoundDog.ai allows each client IP address 10 login, first-run setup, and password change attempts per minute
+HoundDog.ai serves plain HTTP. For HTTPS, put a reverse proxy or load balancer in front of it, and set `HOUNDDOG_URL` in
+`.env` to the address of the proxy, such as `https://hounddog.example.com`.
+
+HoundDog.ai allows each client address 10 login, first-run setup, and password change attempts per minute
 (`HOUNDDOG_AUTH_RATE_LIMIT_EVENTS` and `HOUNDDOG_AUTH_RATE_LIMIT_WINDOW` in `.env`). Clients whose address it cannot see
-share one limit and one login lock per account, so one of them can block login for all of them:
+share one limit and one login lock per account, so one of them can block login for all of them. How to let HoundDog.ai
+see client addresses depends on your setup:
 
 - **Proxy or load balancer on another host:** set `HOUNDDOG_TRUSTED_PROXIES` in `.env` to its IP address or CIDR range.
 - **Proxy on this host:** it connects through the Docker network's gateway, not from `127.0.0.1`. Set
@@ -117,14 +152,14 @@ share one limit and one login lock per account, so one of them can block login f
 - **No proxy:** Docker hides the address of IPv6 clients, and of all clients on Docker Desktop or rootless Docker. Put a
   reverse proxy in front of HoundDog.ai to give these clients separate limits.
 
-The proxy must send the client address in the `X-Forwarded-For` header. Run
-`docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml up -d` after changing `.env`.
+The proxy must send the client address in the `X-Forwarded-For` header. After you change `.env`,
+[apply it](#configuration).
 
 ## Upgrade
 
-Back up your database first, because HoundDog.ai is briefly unavailable while the upgrade runs. Upgrading keeps your
-configuration and data, and also installs the latest CLI. To back up the bundled database of an installation named
-`hounddog`:
+An upgrade keeps your settings and data, and also installs the latest HoundDog CLI. HoundDog.ai is briefly unavailable
+while it migrates the database. Back up the database first, because only a backup lets you go back to the previous
+release. To back up the bundled database:
 
 ```shell
 cd ~/.hounddog/self-hosted/hounddog
@@ -138,42 +173,62 @@ Then upgrade from your clone:
 git pull && ./self-hosted/scripts/upgrade.sh
 ```
 
-HoundDog.ai runs the latest `hounddogai/hounddog-self-hosted` release unless `HOUNDDOG_IMAGE_TAG` in its `.env` names
-another, such as `1.4.0`. If a prerequisite or migration check fails, existing containers keep running. If migration,
-rule update, or startup fails after the services stop, HoundDog.ai stays stopped. Fix the reported error and run
-`./self-hosted/scripts/upgrade.sh` again, or go back to the previous version.
+The script upgrades to the latest release, unless `HOUNDDOG_IMAGE_TAG` in `.env` names another, such as `1.4.0`. If a
+check fails before the services stop, HoundDog.ai keeps running as before. If anything fails after they stop, it stays
+stopped. Fix the reported error and run `./self-hosted/scripts/upgrade.sh` again, or go back to the previous release.
 
-The upgrade refuses a release older than the one running. To go back to one, first set `HOUNDDOG_IMAGE_TAG` in `.env` to
-that release, then restore the database backup made before upgrading from it into an empty database, as below: its last
-command starts that release. Started before `HOUNDDOG_IMAGE_TAG` names it, the newer release would migrate the backup
-again.
+The script refuses to install a release older than the one running. To go back to one:
+
+1. Set `HOUNDDOG_IMAGE_TAG` in `.env` to that release. Otherwise, the newer release would migrate the restored database
+   again.
+2. [Restore the database backup](#restore-a-database-backup) that you made while that release was running, which also
+   starts that release.
 
 ## Uninstall
-
-Uninstall removes HoundDog.ai Self-Hosted and its local data. It offers to back up `.env`, the CLI config, and the
-bundled database first, into the installation's folder. It keeps the CLI, those backups, the clone, and your own
-PostgreSQL database. If a Trial installation replaced an earlier CLI config, uninstalling restores it.
 
 ```shell
 ./self-hosted/scripts/uninstall.sh
 ```
 
+The script removes HoundDog.ai and its local data. It first offers to back up `.env` and the bundled database in the
+installation's directory, and the CLI config in `~/.config/hounddog`. It keeps these backups, the CLI, the Docker
+images, the clone, and your own PostgreSQL database. If a trial installation replaced an earlier CLI config, the script
+restores it.
+
 To start over, uninstall, then run `./self-hosted/scripts/install.sh` again. With your own PostgreSQL, use a new or
 empty database.
 
-To restore a database backup, such as `~/.hounddog/self-hosted/hounddog/hounddog-backup.20260101-120000.sql` that
-uninstalling made, into a fresh Trial installation of the same name: stop the services that use the database, empty it,
-since a newer release may have added tables the backup does not drop, load the backup, set `HOUNDDOG_SECRET_KEY` in
-`.env` to the one in the matching `.env.backup.20260101-120000`, start the services, and restore the matching CLI config
-backup (`~/.config/hounddog/.env.backup.20260101-120000`) to `~/.config/hounddog/.env` (or create a new CLI API key
-in Settings > API Keys):
+## Restore a Database Backup
 
-```shell
-cd ~/.hounddog/self-hosted/hounddog
-docker compose stop caddy worker api
-docker compose exec -T postgres sh -c \
-  'dropdb --username="$POSTGRES_USER" "$POSTGRES_DB" && createdb --username="$POSTGRES_USER" "$POSTGRES_DB"'
-docker compose exec -T postgres \
-  psql --set ON_ERROR_STOP=1 --quiet --username=hounddog hounddog < hounddog-backup.20260101-120000.sql
-docker compose up --detach --wait
-```
+These steps restore a backup of the bundled database that you made before an upgrade or while uninstalling, such as
+`~/.hounddog/self-hosted/hounddog/hounddog-backup.20260101-120000.sql`. If you uninstalled HoundDog.ai, first install it
+again, as a trial with the same name.
+
+1. Stop the services that use the database, and empty it, since a newer release may have added tables that the backup
+   does not drop:
+
+   ```shell
+   cd ~/.hounddog/self-hosted/hounddog
+   docker compose stop caddy worker api
+   docker compose exec -T postgres sh -c \
+     'dropdb --username="$POSTGRES_USER" "$POSTGRES_DB" && createdb --username="$POSTGRES_USER" "$POSTGRES_DB"'
+   ```
+
+2. Load the backup:
+
+   ```shell
+   docker compose exec -T postgres sh -c \
+     'psql --set ON_ERROR_STOP=1 --quiet --username="$POSTGRES_USER" "$POSTGRES_DB"' < hounddog-backup.20260101-120000.sql
+   ```
+
+3. If you installed HoundDog.ai again, set `HOUNDDOG_SECRET_KEY` in `.env` to the one in `.env.backup.20260101-120000`,
+   which decrypts the credentials in the backup.
+4. Start the services:
+
+   ```shell
+   docker compose up --detach --wait
+   ```
+
+5. If you installed HoundDog.ai again, the backup does not have the CLI's new API key. Move
+   `~/.config/hounddog/.env.backup.20260101-120000` back to `~/.config/hounddog/.env`, or create a new organization API
+   key in Settings > API Keys.

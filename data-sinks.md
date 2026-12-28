@@ -1,6 +1,6 @@
 # HoundDog.ai Data Sinks
 
-Generated: 2026-12-24 09:01:35
+Generated: 2026-12-28 09:25:48
 
 🟩 Supported  🟨 Partially Supported  🟥 Not Supported Yet  ⬜ Not Applicable
 
@@ -42,7 +42,7 @@ Generated: 2026-12-24 09:01:35
 | AutoGen \(autogen\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Avalara \(avalara\) | 🟩 | 🟩 | 🟩 | 🟩 | ⬜ | 🟥 | ⬜ | ⬜ |
 | AVD \(azure\-virtual\-desktop\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
-| AWAIR \(awair\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Awair \(awair\) | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | AWS \(aws\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS ACM \(aws\-acm\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Airflow \(aws\-airflow\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -206,7 +206,7 @@ Generated: 2026-12-24 09:01:35
 | AWS Resilience Hub \(aws\-resiliencehub\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Resource Explorer \(aws\-resource\-explorer\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Route 53 \(aws\-route53\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
-| AWS RTBFabric \(aws\-rtbfabric\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+| AWS RTB Fabric \(aws\-rtbfabric\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS S3 \(aws\-s3\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS SageMaker AI \(aws\-sagemaker\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | AWS Savings Plans \(aws\-savingsplans\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
@@ -393,7 +393,7 @@ Generated: 2026-12-24 09:01:35
 | Coda \(coda\) | ⬜ | 🟩 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Codat \(codat\) | 🟩 | 🟩 | ⬜ | 🟩 | 🟩 | ⬜ | ⬜ | ⬜ |
 | Cohere \(cohere\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
-| Commercetools \(commercetools\) | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
+| commercetools \(commercetools\) | ⬜ | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Commvault \(commvault\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | ⬜ | ⬜ |
 | Config Files \(configs\) | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟥 | 🟩 | 🟥 |
 | Confluence \(confluence\) | 🟩 | 🟩 | 🟩 | ⬜ | 🟩 | 🟥 | ⬜ | ⬜ |

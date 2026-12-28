@@ -6,7 +6,7 @@
 #   2. Open http://localhost:3300 and use the one-time HOUNDDOG_SETUP_KEY printed by the installer to create your
 #      organization and owner account.
 # Upgrade with ./self-hosted/scripts/upgrade.sh, and remove HoundDog.ai Self-Hosted with
-# ./self-hosted/scripts/uninstall.sh. The scripts run the same from any folder.
+# ./self-hosted/scripts/uninstall.sh. The scripts run the same from any directory.
 #
 # Scale the API and worker horizontally with:
 #   docker compose --file ~/.hounddog/self-hosted/hounddog/compose.yaml up --detach --wait --scale api=3 --scale worker=2
@@ -60,7 +60,7 @@ services:
       POSTGRES_USER: ${POSTGRES_USER:-hounddog}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-hounddog}
     volumes:
-      # Postgres 18+ expects the volume at /var/lib/postgresql (data lives in a subdirectory).
+      # PostgreSQL 18+ expects the volume at /var/lib/postgresql, since it keeps its data in a subdirectory.
       - postgres_data:/var/lib/postgresql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]

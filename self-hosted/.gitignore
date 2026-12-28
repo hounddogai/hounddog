@@ -1,5 +1,5 @@
-# The configuration of the services when they run from this folder, which holds secrets. scripts/install.sh writes its
-# own to ~/.hounddog/self-hosted instead.
+# The configuration of the services when they run from this directory, which holds secrets. scripts/install.sh writes
+# its own to ~/.hounddog/self-hosted instead.
 .env
 .env.tmp.*
 .env.backup.*
